@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="zh-CN" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>金财数科破解一人「反复填表」的重复信息｜千问办公案例 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <link rel="stylesheet" href="../../assets/official-content.css" />
+  <style>
+.qw-storyboard-wrap {
+  margin: 22px 0;
+  padding: 18px 20px;
+  background: var(--bg-subtle, #f4f2ec);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.qw-sb-head {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+.demo-storyboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sb-frame {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sb-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+.sb-frame figcaption {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+.qw-narration {
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  border-left: 3px solid var(--accent, #ffda3b);
+  border-radius: 0 10px 10px 0;
+}
+.qw-narration-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-narration p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-2, #333);
+}
+.qw-inline-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 12px 0;
+  display: block;
+}
+.qw-ref-text {
+  font-weight: 600;
+  color: var(--ink);
+}
+.qw-prompt-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.qw-prompt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.qw-prompt-pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg-subtle, #f6f4ee);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.qw-copy-btn {
+  appearance: none;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.qw-copy-btn:hover { opacity: .88; }
+.qw-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.qw-step-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-step-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-step-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+.qw-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 26px;
+}
+.qw-meta-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-meta-card .k {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+.qw-meta-card .v {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.qw-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.qw-pager a {
+  display: block;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.qw-pager a:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+.qw-pager .dir {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+.qw-pager .ttl {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.qw-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  padding: 28px 0 56px;
+}
+.qw-aside {
+  position: sticky;
+  top: 84px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  max-height: calc(100vh - 108px);
+  overflow-y: auto;
+}
+.qw-aside-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+.qw-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qw-toc-list a {
+  display: block;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.qw-toc-list a:hover, .qw-toc-list a.current {
+  background: var(--bg-subtle, #f4f2ec);
+  color: var(--ink);
+  font-weight: 600;
+}
+.qw-article {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+.qw-article h2 {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 21px;
+}
+.qw-article h3 {
+  margin-top: 20px;
+  font-size: 17px;
+}
+.qw-article p, .qw-article li {
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: var(--ink-2, #2b2c2a);
+}
+.qw-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.qw-article th, .qw-article td {
+  border: 1px solid var(--border);
+  padding: 9px 12px;
+  text-align: left;
+}
+.qw-article th {
+  background: var(--bg-subtle, #f4f2ec);
+}
+@media (max-width: 960px) {
+  .qw-layout { grid-template-columns: 1fr; }
+  .qw-aside { position: static; max-height: none; }
+  .qw-article { padding: 22px 18px; }
+  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
+    <nav class="nav" aria-label="站点导航">
+      <a href="../../index.html" class="">首页</a>
+      <a href="../../workbuddy.html" class="">WorkBuddy</a>
+      <a href="../../doubao/index.html" class="">豆包工作</a>
+      <a href="../../qwenwork/index.html" class="active">千问办公</a>
+      <a href="../../solutions.html" class="">解决方案库</a>
+      <a href="../../quiz.html" class="">FDE 练习</a>
+    </nav>
+    <a class="header-cta" href="../../analysis.html">学习图谱</a>
+  </div>
+</header>
+<main class="container">
+  <div class="qw-layout">
+    <aside class="qw-aside">
+      <div class="qw-aside-title">本页导航</div>
+      <ul class="qw-toc-list"><li><a href="#sec-demo">操作演示图解</a></li><li><a href="#sec-overview">场景拆解与适用对象</a></li><li><a href="#sec-prompt">可直接使用的提示词</a></li></ul>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
+        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+        <a href="../../solutions.html?platform=qwenwork" style="font-size:13px;color:var(--ink-muted);text-decoration:none;">↗ 浏览三平台解决方案库</a>
+      </div>
+    </aside>
+    <article class="qw-article">
+      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
+        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
+        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
+        <span>真实案例 · 跑业务流程</span>
+      </div>
+      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">真实案例 · 跑业务流程</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(23px,3vw,32px);line-height:1.28;">金财数科破解一人「反复填表」的重复信息</h1>
+      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 18px;">金财数科的一位项目经理通常要同时负责10到20个小项目，客户的新要求散落在多个群聊和会议记录里，项目经理不仅要逐条整理，还要同步修改项目信息、时间安排、需求资料和汇总表。
+过去，一处内容发生变化，工作人员要找到所有相关表格，再逐份修改。只要漏掉一张表，销售、技术和项目经理看到的信息就可能不一样，后续还要花时间确认是谁改的、为什么改。
+引入千问办公后，项目经理可以直接选中需要调整的文字或表格，说明修改意见。系统会找到其他资料中的相同内容并一起更新；如果遇到两种理解或前后冲突，会先请项目经理确认，不会直接修改。
+修改完成后，变化的地方会用红色标出，方便项目经理核对。修改人、时间、原因和信息来源也会自动保存，以后需要查找时，可以看到每一次变化，必要时还可以恢复到之前的版本。
+过去需要几小时完成的多份资料修改，现在可以在一分钟内完成；项目定稿也从原来的1到2个工作日缩短到半天。该团队测算，整体效率提升接近50%。最终是否定稿，仍由项目经理确认。</p>
+      <div class="qw-meta-grid">
+        <div class="qw-meta-card"><div class="k">所属模块</div><div class="v">真实案例</div></div>
+        <div class="qw-meta-card"><div class="k">场景分类</div><div class="v">跑业务流程</div></div>
+        <div class="qw-meta-card"><div class="k">适用对象</div><div class="v">项目经理 / 运营 / 咨询</div></div>
+        <div class="qw-meta-card"><div class="k">核心交付</div><div class="v">操作演示</div></div>
+      </div>
+      <section id="sec-demo"><div class="qw-storyboard-wrap"><div class="qw-sb-head">操作演示图解</div><div class="demo-storyboard"><figure class="sb-frame"><img src="../media/keyframes/e51157eb7554_k01.jpg" alt="金财数科破解一人「反复填表」的重复信息 — ① 场景与界面概览" loading="lazy" /><figcaption>① 场景与界面概览</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/e51157eb7554_k02.jpg" alt="金财数科破解一人「反复填表」的重复信息 — ② 核心操作步骤" loading="lazy" /><figcaption>② 核心操作步骤</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/e51157eb7554_k03.jpg" alt="金财数科破解一人「反复填表」的重复信息 — ③ 处理与执行过程" loading="lazy" /><figcaption>③ 处理与执行过程</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/e51157eb7554_k04.jpg" alt="金财数科破解一人「反复填表」的重复信息 — ④ 成果与交付展示" loading="lazy" /><figcaption>④ 成果与交付展示</figcaption></figure></div><div class="qw-narration"><div class="qw-narration-title">演示旁白要点</div><p>一个PEM同时负责10到20个项目客户改一次需求多份资料都得逐一更新现在圈选要改的文字或单元格直接提出修改意见AI接着修改同步更新关联资料原本数小时的手工操作一分钟内就能完成PEM只需核对调整完成继续生成定稿定稿周期从1到2个工作日缩短到半天修改和变更记录自动留痕出处可查减少沟通争议</p></div></div></section><section id="sec-overview"><h2>场景拆解与适用对象</h2><p>金财数科的一位项目经理通常要同时负责10到20个小项目，客户的新要求散落在多个群聊和会议记录里，项目经理不仅要逐条整理，还要同步修改项目信息、时间安排、需求资料和汇总表。
+过去，一处内容发生变化，工作人员要找到所有相关表格，再逐份修改。只要漏掉一张表，销售、技术和项目经理看到的信息就可能不一样，后续还要花时间确认是谁改的、为什么改。
+引入千问办公后，项目经理可以直接选中需要调整的文字或表格，说明修改意见。系统会找到其他资料中的相同内容并一起更新；如果遇到两种理解或前后冲突，会先请项目经理确认，不会直接修改。
+修改完成后，变化的地方会用红色标出，方便项目经理核对。修改人、时间、原因和信息来源也会自动保存，以后需要查找时，可以看到每一次变化，必要时还可以恢复到之前的版本。
+过去需要几小时完成的多份资料修改，现在可以在一分钟内完成；项目定稿也从原来的1到2个工作日缩短到半天。该团队测算，整体效率提升接近50%。最终是否定稿，仍由项目经理确认。</p><div style=margin-top:12px;><strong>适用岗位：</strong><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">项目经理</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">运营</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">咨询</span></div><div style=margin-top:8px;><strong>任务类型：</strong><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">钉钉集成</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">数据分析</span></div></section><section id="sec-prompt"><h2>可直接使用的提示词</h2><div class="qw-prompt-box"><div class="qw-prompt-head"><span style="font-size:13.5px;color:var(--ink-muted);">复制后替换为你的业务材料，在千问办公中直接发起任务</span><button type="button" class="qw-copy-btn" id="copyPromptBtn">复制提示词</button></div><pre class="qw-prompt-pre" id="promptContent">请构建一个「项目需求协同定稿助理」工作流，面向同时管理多个项目的PM，把客户诉求转成关联资料同步更新，要求如下：
+
+核心功能模块： 挂载能力：先加载钉钉在线文档、AI表格与会议纪要能力，以授权资料为准。 第一步 · 需求汇总：读取指定群聊、会议纪要与项目资料，整理客户变更，标注来源、时间、关联项目及待确认事项。 第二步 · 圈选共创：文档与对话区并列，支持选中文字或单元格直接提出修改意见，自动识别关联字段；歧义与冲突先确认。 第三步 · 联动修改：同步更新项目信息、排期、需求资料及总台账中的负责人、时间节点和接口口径，仅改确认范围，保留公式与无关内容。 第四步 · 核对定稿：改动标红，展示修改前后对比与跨表一致性检查，供PM核对后定稿。 第五步 · 变更留痕：记录修改人、时间、原因、来源与批注，支持历史查询；平台具备版本能力时，经确认回滚。
+
+视觉要求： 白底、绿色强调，左侧意见与任务区、右侧文档表格，多标签切换，红字高亮修改，清晰展示执行状态。
+
+技术与输出： 直接更新原在线文件，不另建展示页；写入后回查，权限不足或失败如实说明。交付源文件链接、定稿摘要与变更清单，不承诺固定提效比例。
+
+呈现“汇总诉求→圈选修改→跨表同步→人工定稿→留痕追溯”的闭环。</pre></div></section>
+      <nav class="qw-pager" aria-label="上下篇案例">
+        <a href="zhongyi-image-record-20261127.html"><span class="dir">← 上一个案例</span><span class="ttl">杭州中艺实业股份有限公司从填表提需求，到群聊图片需求自动归集</span></a>
+        <a href="kaihang-lc-documents-20261127.html"><span class="dir">下一个案例 →</span><span class="ttl">浙江凯航物产有限公司从分步处理单证，到检查申请一条龙</span></a>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="source-label">FDE 学院 · 千问办公案例与行业应用</div>
+    <div class="footer-links">
+      <a href="../../index.html">FDE 学院首页</a>
+      <a href="../../workbuddy.html">WorkBuddy 专区</a>
+      <a href="../../doubao/index.html">豆包工作专区</a>
+      <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../solutions.html">解决方案库</a>
+      <a href="../../quiz.html">FDE 练习</a>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+<script>
+const btn = document.getElementById('copyPromptBtn');
+if (btn) {
+  btn.addEventListener('click', async () => {
+    const txt = document.getElementById('promptContent')?.textContent || '';
+    try {
+      await navigator.clipboard.writeText(txt);
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => btn.textContent = '复制提示词', 1800);
+    } catch (e) {
+      btn.textContent = '请手动选中复制';
+    }
+  });
+}
+</script>
+</body>
+</html>

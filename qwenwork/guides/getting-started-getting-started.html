@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>快速开始｜千问办公使用指南 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <link rel="stylesheet" href="../../assets/official-content.css" />
+  <style>
+.qw-storyboard-wrap {
+  margin: 22px 0;
+  padding: 18px 20px;
+  background: var(--bg-subtle, #f4f2ec);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.qw-sb-head {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+.demo-storyboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sb-frame {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sb-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+.sb-frame figcaption {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+.qw-narration {
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  border-left: 3px solid var(--accent, #ffda3b);
+  border-radius: 0 10px 10px 0;
+}
+.qw-narration-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-narration p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-2, #333);
+}
+.qw-inline-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 12px 0;
+  display: block;
+}
+.qw-ref-text {
+  font-weight: 600;
+  color: var(--ink);
+}
+.qw-prompt-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.qw-prompt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.qw-prompt-pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg-subtle, #f6f4ee);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.qw-copy-btn {
+  appearance: none;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.qw-copy-btn:hover { opacity: .88; }
+.qw-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.qw-step-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-step-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-step-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+.qw-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 26px;
+}
+.qw-meta-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-meta-card .k {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+.qw-meta-card .v {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.qw-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.qw-pager a {
+  display: block;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.qw-pager a:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+.qw-pager .dir {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+.qw-pager .ttl {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.qw-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  padding: 28px 0 56px;
+}
+.qw-aside {
+  position: sticky;
+  top: 84px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  max-height: calc(100vh - 108px);
+  overflow-y: auto;
+}
+.qw-aside-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+.qw-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qw-toc-list a {
+  display: block;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.qw-toc-list a:hover, .qw-toc-list a.current {
+  background: var(--bg-subtle, #f4f2ec);
+  color: var(--ink);
+  font-weight: 600;
+}
+.qw-article {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+.qw-article h2 {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 21px;
+}
+.qw-article h3 {
+  margin-top: 20px;
+  font-size: 17px;
+}
+.qw-article p, .qw-article li {
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: var(--ink-2, #2b2c2a);
+}
+.qw-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.qw-article th, .qw-article td {
+  border: 1px solid var(--border);
+  padding: 9px 12px;
+  text-align: left;
+}
+.qw-article th {
+  background: var(--bg-subtle, #f4f2ec);
+}
+@media (max-width: 960px) {
+  .qw-layout { grid-template-columns: 1fr; }
+  .qw-aside { position: static; max-height: none; }
+  .qw-article { padding: 22px 18px; }
+  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
+    <nav class="nav" aria-label="站点导航">
+      <a href="../../index.html" class="">首页</a>
+      <a href="../../workbuddy.html" class="">WorkBuddy</a>
+      <a href="../../doubao/index.html" class="">豆包工作</a>
+      <a href="../../qwenwork/index.html" class="active">千问办公</a>
+      <a href="../../solutions.html" class="">解决方案库</a>
+      <a href="../../quiz.html" class="">FDE 练习</a>
+    </nav>
+    <a class="header-cta" href="../../analysis.html">学习图谱</a>
+  </div>
+</header>
+<main class="container">
+  <div class="qw-layout">
+    <aside class="qw-aside">
+      <div class="qw-aside-title">本文目录</div>
+      <ul class="qw-toc-list"><li><a href="#manual-getting-started-getting-started-section-1">功能简介</a></li><li><a href="#manual-getting-started-getting-started-section-2">操作流程</a></li></ul>
+      <div class="qw-aside-title" style="margin-top:18px;">同组指南 · 产品概览</div>
+      <ul class="qw-toc-list"><li><a href="getting-started-getting-started.html" class="current">快速开始</a></li><li><a href="overview-dingtalk.html" class="">完整打通钉钉应用</a></li><li><a href="overview-office.html" class="">强大的通用办公能力</a></li><li><a href="overview-research.html" class="">信息检索与深度研究</a></li><li><a href="overview-recognition.html" class="">识读能力完善</a></li><li><a href="overview-multimodal.html" class="">完备的多模态能力</a></li><li><a href="overview-web-delivery.html" class="">网页交付能力</a></li><li><a href="overview-browser.html" class="">浏览器自动化</a></li><li><a href="overview-local-files.html" class="">本地文件操作</a></li><li><a href="overview-schedule.html" class="">定时任务</a></li></ul>
+      <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border);">
+        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+      </div>
+    </aside>
+    <article class="qw-article">
+      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
+        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
+        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
+        <span>使用指南 · 产品概览</span>
+      </div>
+      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">使用指南 · 产品概览</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);line-height:1.25;">快速开始</h1>
+      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 22px;">功能简介 千问办公现阶段提供三种使用方式，覆盖日常办公、移动响应与深度编辑等多元场景，您可根据需求灵活选择。 操作流程 钉钉内使用： 电脑端钉钉 &gt; 左侧 导航栏 &gt; 千问办公 可在工作台内直接唤起。无需额外登录或跳转，AI能力与钉钉原生界面无缝融合，支持在聊天、文档、日程等场景…</p>
+      <div class="qw-guide-body">
+        <h2 id="manual-getting-started-getting-started-section-1">功能简介</h2>
+<p>千问办公现阶段提供<strong>三种使用方式</strong>，覆盖日常办公、移动响应与深度编辑等多元场景，您可根据需求灵活选择。</p>
+<h2 id="manual-getting-started-getting-started-section-2">操作流程</h2>
+<h4>钉钉内使用：</h4>
+<p><strong>电脑端钉钉 &gt;</strong> 左侧 <strong>导航栏 &gt; 千问办公</strong> 可在工作台内直接唤起。无需额外登录或跳转，AI能力与钉钉原生界面无缝融合，支持在聊天、文档、日程等场景中随时调用。</p>
+<h4>网页端</h4>
+<p>浏览器访问 <span class="qw-ref-text">qwenwork.cn/signin</span>，登录钉钉账号后即开即用，无需下载安装。出差途中、临时换设备或紧急任务处理时，网页端保证用户第一时间进入工作状态，所有数据云端实时同步。</p>
+<h4>桌面端</h4>
+<p>访问官网下载并安装桌面客户端，登录后即可获得完整的产品体验。桌面端直连本地文件系统，支持对本地文档、表格、图片、视频进行直接分析与处理，操作逻辑与本地软件完全一致，适合需要高强度文件处理或内容创作的深度办公场景。</p>
+      </div>
+      <nav class="qw-pager" aria-label="上下篇指南">
+        <div></div>
+        <a href="overview-dingtalk.html"><span class="dir">下一篇指南 →</span><span class="ttl">完整打通钉钉应用</span></a>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="source-label">FDE 学院 · 千问办公使用指南</div>
+    <div class="footer-links">
+      <a href="../../index.html">FDE 学院首页</a>
+      <a href="../../workbuddy.html">WorkBuddy 专区</a>
+      <a href="../../doubao/index.html">豆包工作专区</a>
+      <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../solutions.html">解决方案库</a>
+      <a href="../../quiz.html">FDE 练习</a>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

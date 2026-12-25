@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>一支汽车短片把「暖」拍进每个细节｜千问办公案例 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <link rel="stylesheet" href="../../assets/official-content.css" />
+  <style>
+.qw-storyboard-wrap {
+  margin: 22px 0;
+  padding: 18px 20px;
+  background: var(--bg-subtle, #f4f2ec);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.qw-sb-head {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+.demo-storyboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sb-frame {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sb-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+.sb-frame figcaption {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+.qw-narration {
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  border-left: 3px solid var(--accent, #ffda3b);
+  border-radius: 0 10px 10px 0;
+}
+.qw-narration-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-narration p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-2, #333);
+}
+.qw-inline-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 12px 0;
+  display: block;
+}
+.qw-ref-text {
+  font-weight: 600;
+  color: var(--ink);
+}
+.qw-prompt-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.qw-prompt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.qw-prompt-pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg-subtle, #f6f4ee);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.qw-copy-btn {
+  appearance: none;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.qw-copy-btn:hover { opacity: .88; }
+.qw-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.qw-step-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-step-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-step-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+.qw-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 26px;
+}
+.qw-meta-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-meta-card .k {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+.qw-meta-card .v {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.qw-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.qw-pager a {
+  display: block;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.qw-pager a:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+.qw-pager .dir {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+.qw-pager .ttl {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.qw-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  padding: 28px 0 56px;
+}
+.qw-aside {
+  position: sticky;
+  top: 84px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  max-height: calc(100vh - 108px);
+  overflow-y: auto;
+}
+.qw-aside-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+.qw-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qw-toc-list a {
+  display: block;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.qw-toc-list a:hover, .qw-toc-list a.current {
+  background: var(--bg-subtle, #f4f2ec);
+  color: var(--ink);
+  font-weight: 600;
+}
+.qw-article {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+.qw-article h2 {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 21px;
+}
+.qw-article h3 {
+  margin-top: 20px;
+  font-size: 17px;
+}
+.qw-article p, .qw-article li {
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: var(--ink-2, #2b2c2a);
+}
+.qw-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.qw-article th, .qw-article td {
+  border: 1px solid var(--border);
+  padding: 9px 12px;
+  text-align: left;
+}
+.qw-article th {
+  background: var(--bg-subtle, #f4f2ec);
+}
+@media (max-width: 960px) {
+  .qw-layout { grid-template-columns: 1fr; }
+  .qw-aside { position: static; max-height: none; }
+  .qw-article { padding: 22px 18px; }
+  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
+    <nav class="nav" aria-label="站点导航">
+      <a href="../../index.html" class="">首页</a>
+      <a href="../../workbuddy.html" class="">WorkBuddy</a>
+      <a href="../../doubao/index.html" class="">豆包工作</a>
+      <a href="../../qwenwork/index.html" class="active">千问办公</a>
+      <a href="../../solutions.html" class="">解决方案库</a>
+      <a href="../../quiz.html" class="">FDE 练习</a>
+    </nav>
+    <a class="header-cta" href="../../analysis.html">学习图谱</a>
+  </div>
+</header>
+<main class="container">
+  <div class="qw-layout">
+    <aside class="qw-aside">
+      <div class="qw-aside-title">本页导航</div>
+      <ul class="qw-toc-list"><li><a href="#sec-demo">操作演示图解</a></li><li><a href="#sec-overview">场景拆解与适用对象</a></li><li><a href="#sec-prompt">可直接使用的提示词</a></li></ul>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
+        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+        <a href="../../solutions.html?platform=qwenwork" style="font-size:13px;color:var(--ink-muted);text-decoration:none;">↗ 浏览三平台解决方案库</a>
+      </div>
+    </aside>
+    <article class="qw-article">
+      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
+        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
+        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
+        <span>真实案例 · 做图 &amp; 视频</span>
+      </div>
+      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">真实案例 · 做图 &amp; 视频</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(23px,3vw,32px);line-height:1.28;">一支汽车短片把「暖」拍进每个细节</h1>
+      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 18px;">备车、找群演、封雪路、航拍跟车，一支汽车广告往往要拍上几天。这段视频由千问办公「创意」直接生成：老人在车前搓手，热水灌进保温杯，全家驶过积雪林道，停在暖光小木屋前。几句提示词，就得到一支创意样片。</p>
+      <div class="qw-meta-grid">
+        <div class="qw-meta-card"><div class="k">所属模块</div><div class="v">真实案例</div></div>
+        <div class="qw-meta-card"><div class="k">场景分类</div><div class="v">做图 &amp; 视频</div></div>
+        <div class="qw-meta-card"><div class="k">适用对象</div><div class="v">销售 / 博主 / 运营</div></div>
+        <div class="qw-meta-card"><div class="k">核心交付</div><div class="v">视频作品</div></div>
+      </div>
+      <section id="sec-demo"><div class="qw-storyboard-wrap"><div class="qw-sb-head">操作演示图解</div><div class="demo-storyboard"><figure class="sb-frame"><img src="../media/keyframes/6bd32eb7ffb2_k01.jpg" alt="一支汽车短片把「暖」拍进每个细节 — ① 场景与界面概览" loading="lazy" /><figcaption>① 场景与界面概览</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/6bd32eb7ffb2_k02.jpg" alt="一支汽车短片把「暖」拍进每个细节 — ② 核心操作步骤" loading="lazy" /><figcaption>② 核心操作步骤</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/6bd32eb7ffb2_k03.jpg" alt="一支汽车短片把「暖」拍进每个细节 — ③ 处理与执行过程" loading="lazy" /><figcaption>③ 处理与执行过程</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/6bd32eb7ffb2_k04.jpg" alt="一支汽车短片把「暖」拍进每个细节 — ④ 成果与交付展示" loading="lazy" /><figcaption>④ 成果与交付展示</figcaption></figure></div></div></section><section id="sec-overview"><h2>场景拆解与适用对象</h2><p>备车、找群演、封雪路、航拍跟车，一支汽车广告往往要拍上几天。这段视频由千问办公「创意」直接生成：老人在车前搓手，热水灌进保温杯，全家驶过积雪林道，停在暖光小木屋前。几句提示词，就得到一支创意样片。</p><div style=margin-top:12px;><strong>适用岗位：</strong><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">销售</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">博主</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">运营</span></div><div style=margin-top:8px;><strong>任务类型：</strong><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">制作视频</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">多媒体素材</span></div></section><section id="sec-prompt"><h2>可直接使用的提示词</h2><div class="qw-prompt-box"><div class="qw-prompt-head"><span style="font-size:13.5px;color:var(--ink-muted);">复制后替换为你的业务材料，在千问办公中直接发起任务</span><button type="button" class="qw-copy-btn" id="copyPromptBtn">复制提示词</button></div><pre class="qw-prompt-pre" id="promptContent">请制作一支「一车暖意」汽车冬日营销短片，以全家出游串联雪景旅途与温暖团聚，要求如下：
+
+核心内容模块：
+
+先建立家庭成员、SUV与冬日场景设定，统一人物服装、车辆外观和空间关系。
+
+第一步 · 暖心准备：从长辈站在雪中车旁开场，切入热水注入保温杯、黄衣男孩在门口期待、父母将行李装入后备箱，以生活细节铺垫出行。
+
+第二步 · 全家启程：家人陆续上车，车辆驶出车库；切入父亲驾驶、母亲陪伴孩子的车内画面，男孩指向窗外，呈现轻松愉快的家庭互动。
+
+第三步 · 雪境穿行：SUV沿覆雪森林道路前进，交替使用车身跟拍与高空俯视，展现松林、雪地、冬日阳光及蜿蜒道路，突出旅途的开阔与安稳。
+
+第四步 · 温暖抵达：车辆停在暖灯木屋前，家人下车、牵手走向屋内，以雪夜和灯火收束，接黑底白字的家庭出行主题文案。
+
+视觉要求：
+
+写实电影感，蓝白雪景对比琥珀暖光；结合生活特写、车内中景与航拍远景，节奏舒缓，避免炫技特效和参数堆砌。
+
+技术与输出：
+
+约44秒、16:9横屏；保持人物、车辆与行驶方向连续，配温暖音乐和自然环境音。检查穿帮后导出高清成片，不带品牌或团队署名。
+
+呈现“载着一家人，也载着一车暖意”。</pre></div></section>
+      <nav class="qw-pager" aria-label="上下篇案例">
+        <a href="winter-coffee-creative-20261127.html"><span class="dir">← 上一个案例</span><span class="ttl">不用等天气、不用守镜头，一杯热咖啡的门店大片当天就能出</span></a>
+        <a href="warm-water-home-creative-20261127.html"><span class="dir">下一个案例 →</span><span class="ttl">深夜下班的一杯热水，被 AI 拍出了治愈感</span></a>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="source-label">FDE 学院 · 千问办公案例与行业应用</div>
+    <div class="footer-links">
+      <a href="../../index.html">FDE 学院首页</a>
+      <a href="../../workbuddy.html">WorkBuddy 专区</a>
+      <a href="../../doubao/index.html">豆包工作专区</a>
+      <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../solutions.html">解决方案库</a>
+      <a href="../../quiz.html">FDE 练习</a>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+<script>
+const btn = document.getElementById('copyPromptBtn');
+if (btn) {
+  btn.addEventListener('click', async () => {
+    const txt = document.getElementById('promptContent')?.textContent || '';
+    try {
+      await navigator.clipboard.writeText(txt);
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => btn.textContent = '复制提示词', 1800);
+    } catch (e) {
+      btn.textContent = '请手动选中复制';
+    }
+  });
+}
+</script>
+</body>
+</html>

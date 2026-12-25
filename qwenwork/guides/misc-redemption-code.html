@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>兑换码兑换指引｜千问办公使用指南 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <link rel="stylesheet" href="../../assets/official-content.css" />
+  <style>
+.qw-storyboard-wrap {
+  margin: 22px 0;
+  padding: 18px 20px;
+  background: var(--bg-subtle, #f4f2ec);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.qw-sb-head {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+.demo-storyboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sb-frame {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sb-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+.sb-frame figcaption {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+.qw-narration {
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  border-left: 3px solid var(--accent, #ffda3b);
+  border-radius: 0 10px 10px 0;
+}
+.qw-narration-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-narration p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-2, #333);
+}
+.qw-inline-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 12px 0;
+  display: block;
+}
+.qw-ref-text {
+  font-weight: 600;
+  color: var(--ink);
+}
+.qw-prompt-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.qw-prompt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.qw-prompt-pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg-subtle, #f6f4ee);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.qw-copy-btn {
+  appearance: none;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.qw-copy-btn:hover { opacity: .88; }
+.qw-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.qw-step-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-step-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-step-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+.qw-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 26px;
+}
+.qw-meta-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-meta-card .k {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+.qw-meta-card .v {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.qw-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.qw-pager a {
+  display: block;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.qw-pager a:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+.qw-pager .dir {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+.qw-pager .ttl {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.qw-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  padding: 28px 0 56px;
+}
+.qw-aside {
+  position: sticky;
+  top: 84px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  max-height: calc(100vh - 108px);
+  overflow-y: auto;
+}
+.qw-aside-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+.qw-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qw-toc-list a {
+  display: block;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.qw-toc-list a:hover, .qw-toc-list a.current {
+  background: var(--bg-subtle, #f4f2ec);
+  color: var(--ink);
+  font-weight: 600;
+}
+.qw-article {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+.qw-article h2 {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 21px;
+}
+.qw-article h3 {
+  margin-top: 20px;
+  font-size: 17px;
+}
+.qw-article p, .qw-article li {
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: var(--ink-2, #2b2c2a);
+}
+.qw-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.qw-article th, .qw-article td {
+  border: 1px solid var(--border);
+  padding: 9px 12px;
+  text-align: left;
+}
+.qw-article th {
+  background: var(--bg-subtle, #f4f2ec);
+}
+@media (max-width: 960px) {
+  .qw-layout { grid-template-columns: 1fr; }
+  .qw-aside { position: static; max-height: none; }
+  .qw-article { padding: 22px 18px; }
+  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
+    <nav class="nav" aria-label="站点导航">
+      <a href="../../index.html" class="">首页</a>
+      <a href="../../workbuddy.html" class="">WorkBuddy</a>
+      <a href="../../doubao/index.html" class="">豆包工作</a>
+      <a href="../../qwenwork/index.html" class="active">千问办公</a>
+      <a href="../../solutions.html" class="">解决方案库</a>
+      <a href="../../quiz.html" class="">FDE 练习</a>
+    </nav>
+    <a class="header-cta" href="../../analysis.html">学习图谱</a>
+  </div>
+</header>
+<main class="container">
+  <div class="qw-layout">
+    <aside class="qw-aside">
+      <div class="qw-aside-title">本文目录</div>
+      <ul class="qw-toc-list"><li><a href="#manual-misc-redemption-code-section-1">兑换指南</a></li><li><a href="#sec-2">桌面端</a></li><li><a href="#sec-3">网页端 / 钉钉PC端</a></li><li><a href="#sec-4">钉钉移动端</a></li><li><a href="#manual-misc-redemption-code-section-2">兑换规则</a></li><li><a href="#sec-6">兑换码类型</a></li><li><a href="#sec-7">兑换规则</a></li><li><a href="#sec-8">到账查询</a></li></ul>
+      <div class="qw-aside-title" style="margin-top:18px;">同组指南 · 其他指南</div>
+      <ul class="qw-toc-list"><li><a href="misc-redemption-code.html" class="current">兑换码兑换指引</a></li></ul>
+      <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border);">
+        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+      </div>
+    </aside>
+    <article class="qw-article">
+      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
+        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
+        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
+        <span>使用指南 · 其他指南</span>
+      </div>
+      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">使用指南 · 其他指南</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);line-height:1.25;">兑换码兑换指引</h1>
+      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 22px;">兑换指南 桌面端 积分兑换码与订阅兑换码，为同一个入口。兑换流程如下： 切换至个人版；点左下角头像，选择【设置】 选择【个人资料】，找到兑换码点击【去兑换】 网页端 / 钉钉PC端 积分兑换码与订阅兑换码，为同一个入口。兑换流程如下： 切换至个人版；点左下角头像，选择【设置】 选…</p>
+      <div class="qw-guide-body">
+        <h2 id="manual-misc-redemption-code-section-1">兑换指南</h2>
+<h3 id="sec-2">桌面端</h3>
+<p><strong>积分</strong>兑换码与<strong>订阅</strong>兑换码，<strong>为同一个入口</strong>。兑换流程如下：</p>
+<div class="manual-note"><div class="manual-note-copy"><p>切换至个人版；点左下角头像，选择【<strong>设置</strong>】
+选择【<strong>个人资料</strong>】，找到兑换码点击【去兑换】</p>
+<p><img src="../media/images/34076d1accd8.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" />
+<img src="../media/images/5e17c9de0eec.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" /></p></div></div>
+
+<h3 id="sec-3">网页端 / 钉钉PC端</h3>
+<p>积分兑换码与订阅兑换码，<strong>为同一个入口</strong>。兑换流程如下：</p>
+<div class="manual-note"><div class="manual-note-copy"><p>切换至个人版；点左下角头像，选择【<strong>设置</strong>】
+选择【<strong>订阅</strong>】，找到兑换码选择【去兑换】</p>
+<p><img src="../media/images/90e0bd4823cb.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" />
+<img src="../media/images/9896114c72e6.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" /></p></div></div>
+
+<h3 id="sec-4">钉钉移动端</h3>
+<p>目前暂不支持兑换，敬请谅解</p>
+<hr >
+<h2 id="manual-misc-redemption-code-section-2">兑换规则</h2>
+<h3 id="sec-6">兑换码类型</h3>
+<ul>
+<li>目前有 4 类兑换码类型，个人用户账户支持领取以下兑换码：</li>
+<li>个人积分兑换码</li>
+<li>个人基础版兑换码</li>
+<li>个人标准版兑换码</li>
+<li>个人高级版兑换码</li>
+</ul>
+<h3 id="sec-7">兑换规则</h3>
+<ul>
+<li>千问办公积分，兑换需注册干问办公账号；仅支持干问办公内使用</li>
+<li>个人版兑换码不支持充值到企业账号</li>
+<li>个人标准版支持领取个人标准版兑换码，权益时长累加</li>
+<li>个人标准版和个人高级版不支持同时兑换和领取</li>
+<li>兑换时登录的账号，即为积分归属的账号；积分不支持多账号通用</li>
+<li>积分与订阅权益有效期，请以活动官方说明为准</li>
+<li>本产品属于虚拟权益产品。一经充值，不支持退换；请核对充值账号无误后，再兑换</li>
+</ul>
+<h3 id="sec-8">到账查询</h3>
+<ul>
+<li><strong>积分兑换到账查询</strong>：在独立端，登录个人版账号。左下角点击头像选择【设置】，点击【订阅和用量】；权益生效可能有短时间延迟，请耐心等待。</li>
+</ul>
+<div class="manual-note"><div class="manual-note-copy"><p>点左下角头像，选择【设置】，在【订阅和用量】-【我的积分】，即可检查权益是否生效
+点击【明细】，即可查看积分具体获得明细</p>
+<p><img src="../media/images/c6039482e71c.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" />
+<img src="../media/images/a031e263fd04.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" /></p></div></div>
+
+<ul>
+<li><strong>订阅兑换到账查询</strong>：在独立端，登录个人版账号。左下角点击头像选择【设置】，点击【订阅和用量】；权益生效可能有短时间延迟，请耐心等待。</li>
+</ul>
+<div class="manual-note"><div class="manual-note-copy"><p>点左下角头像，选择【设置】；点击【订阅和用量】，即可检查兑权益是否已生效
+在【订阅和用量】-【套餐】，检查订阅权益类型和到期时间</p>
+<p><img src="../media/images/d80502c998cf.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" />
+<img src="../media/images/f8edd9fdb77b.jpg" alt="兑换码兑换指引界面" loading="lazy" class="qw-inline-img" /></p></div></div>
+      </div>
+      <nav class="qw-pager" aria-label="上下篇指南">
+        <a href="scenarios-ecommerce-5.html"><span class="dir">← 上一篇指南</span><span class="ttl">瓴羊电商数据连接器</span></a>
+        <div></div>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="source-label">FDE 学院 · 千问办公使用指南</div>
+    <div class="footer-links">
+      <a href="../../index.html">FDE 学院首页</a>
+      <a href="../../workbuddy.html">WorkBuddy 专区</a>
+      <a href="../../doubao/index.html">豆包工作专区</a>
+      <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../solutions.html">解决方案库</a>
+      <a href="../../quiz.html">FDE 练习</a>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

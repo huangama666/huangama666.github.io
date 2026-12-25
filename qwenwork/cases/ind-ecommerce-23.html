@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-CN" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>万相台批量建全站推计划｜千问办公案例 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <link rel="stylesheet" href="../../assets/official-content.css" />
+  <style>
+.qw-storyboard-wrap {
+  margin: 22px 0;
+  padding: 18px 20px;
+  background: var(--bg-subtle, #f4f2ec);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.qw-sb-head {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+.demo-storyboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sb-frame {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sb-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+.sb-frame figcaption {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+.qw-narration {
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  border-left: 3px solid var(--accent, #ffda3b);
+  border-radius: 0 10px 10px 0;
+}
+.qw-narration-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-narration p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-2, #333);
+}
+.qw-inline-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 12px 0;
+  display: block;
+}
+.qw-ref-text {
+  font-weight: 600;
+  color: var(--ink);
+}
+.qw-prompt-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-top: 14px;
+}
+.qw-prompt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.qw-prompt-pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg-subtle, #f6f4ee);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.qw-copy-btn {
+  appearance: none;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.qw-copy-btn:hover { opacity: .88; }
+.qw-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.qw-step-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-step-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.qw-step-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+.qw-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 26px;
+}
+.qw-meta-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.qw-meta-card .k {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+.qw-meta-card .v {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.qw-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.qw-pager a {
+  display: block;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.qw-pager a:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+.qw-pager .dir {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+.qw-pager .ttl {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.qw-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  padding: 28px 0 56px;
+}
+.qw-aside {
+  position: sticky;
+  top: 84px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  max-height: calc(100vh - 108px);
+  overflow-y: auto;
+}
+.qw-aside-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+.qw-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qw-toc-list a {
+  display: block;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.qw-toc-list a:hover, .qw-toc-list a.current {
+  background: var(--bg-subtle, #f4f2ec);
+  color: var(--ink);
+  font-weight: 600;
+}
+.qw-article {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+.qw-article h2 {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 21px;
+}
+.qw-article h3 {
+  margin-top: 20px;
+  font-size: 17px;
+}
+.qw-article p, .qw-article li {
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: var(--ink-2, #2b2c2a);
+}
+.qw-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.qw-article th, .qw-article td {
+  border: 1px solid var(--border);
+  padding: 9px 12px;
+  text-align: left;
+}
+.qw-article th {
+  background: var(--bg-subtle, #f4f2ec);
+}
+@media (max-width: 960px) {
+  .qw-layout { grid-template-columns: 1fr; }
+  .qw-aside { position: static; max-height: none; }
+  .qw-article { padding: 22px 18px; }
+  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
+    <nav class="nav" aria-label="站点导航">
+      <a href="../../index.html" class="">首页</a>
+      <a href="../../workbuddy.html" class="">WorkBuddy</a>
+      <a href="../../doubao/index.html" class="">豆包工作</a>
+      <a href="../../qwenwork/index.html" class="active">千问办公</a>
+      <a href="../../solutions.html" class="">解决方案库</a>
+      <a href="../../quiz.html" class="">FDE 练习</a>
+    </nav>
+    <a class="header-cta" href="../../analysis.html">学习图谱</a>
+  </div>
+</header>
+<main class="container">
+  <div class="qw-layout">
+    <aside class="qw-aside">
+      <div class="qw-aside-title">本页导航</div>
+      <ul class="qw-toc-list"><li><a href="#sec-demo">操作演示图解</a></li><li><a href="#sec-flow">业务流程与交付标准</a></li><li><a href="#sec-steps">实施步骤拆解</a></li><li><a href="#sec-prompt">可直接使用的提示词</a></li></ul>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
+        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+        <a href="../../solutions.html?platform=qwenwork" style="font-size:13px;color:var(--ink-muted);text-decoration:none;">↗ 浏览三平台解决方案库</a>
+      </div>
+    </aside>
+    <article class="qw-article">
+      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
+        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
+        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
+        <span>电商行业 · 渠道投放与获客</span>
+      </div>
+      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">电商行业 · 渠道投放与获客</span>
+      <h1 style="margin:0 0 12px;font-size:clamp(23px,3vw,32px);line-height:1.28;">万相台批量建全站推计划</h1>
+      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 18px;">按天猫商品表逐款设预算</p>
+      <div class="qw-meta-grid">
+        <div class="qw-meta-card"><div class="k">所属模块</div><div class="v">行业应用 · 电商行业</div></div>
+        <div class="qw-meta-card"><div class="k">场景分类</div><div class="v">渠道投放与获客</div></div>
+        <div class="qw-meta-card"><div class="k">适用对象</div><div class="v">电商行业</div></div>
+        <div class="qw-meta-card"><div class="k">核心交付</div><div class="v">投放计划</div></div>
+      </div>
+      <section id="sec-demo"><div class="qw-storyboard-wrap"><div class="qw-sb-head">操作演示图解</div><div class="demo-storyboard"><figure class="sb-frame"><img src="../media/keyframes/9a426daf00e1_k01.jpg" alt="万相台批量建全站推计划 — ① 场景与界面概览" loading="lazy" /><figcaption>① 场景与界面概览</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/9a426daf00e1_k02.jpg" alt="万相台批量建全站推计划 — ② 核心操作步骤" loading="lazy" /><figcaption>② 核心操作步骤</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/9a426daf00e1_k03.jpg" alt="万相台批量建全站推计划 — ③ 处理与执行过程" loading="lazy" /><figcaption>③ 处理与执行过程</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/9a426daf00e1_k04.jpg" alt="万相台批量建全站推计划 — ④ 成果与交付展示" loading="lazy" /><figcaption>④ 成果与交付展示</figcaption></figure></div></div></section><section id="sec-flow"><h2>业务流程与交付标准</h2><div class="qw-step-grid"><div class="qw-step-card"><strong>复核与沉淀规则</strong><p>最终做到：一款一计划，预算不混用，缺失参数先确认，配置与实际投放分开。</p></div></div></section><section id="sec-steps"><h2>这个案例怎么做</h2><p>请按天猫商品投放表逐款配置全站推计划，核对各款日预算，保留出价与目标投产比要求，缺失参数先标为待确认。每款商品独立对应计划与预算，先完成配置检查，不直接创建或启动线上投放。要求如下：</p><div class="qw-step-grid"><div class="qw-step-card"><strong>第一步 · 读取商品投放表</strong><p>读取天猫商品投放表.xlsx，提取商品ID、商品名称、日预算、出价要求及目标投产比。</p></div><div class="qw-step-card"><strong>第二步 · 建立逐款计划对应</strong><p>按商品ID关联计划，形成商品、计划名称和独立参数清单。</p></div><div class="qw-step-card"><strong>第三步 · 配置并核对预算</strong><p>逐款将表中日预算填入对应配置，核对商品ID与预算没有错位。</p></div><div class="qw-step-card"><strong>第四步 · 保留出价与目标要求</strong><p>将出价方式、出价参数和目标投产比分开记录。</p></div><div class="qw-step-card"><strong>第五步 · 完成创建前检查</strong><p>列出尚需确认的出价、起止日期、可投商品及同款已有计划。</p></div><div class="qw-step-card"><strong>第六步 · 整理配置清单</strong><p>生成全站推计划_逐款配置清单.xlsx，包含商品ID、商品、计划、日预算、出价要求、目标投产比、核对结果及待确认事项。</p></div></div><div class="qw-narration" style="margin-top:14px;"><div class="qw-narration-title">交付与复核</div><p>最终做到：一款一计划，预算不混用，缺失参数先确认，配置与实际投放分开。</p></div></section><section id="sec-prompt"><h2>可直接使用的提示词</h2><div class="qw-prompt-box"><div class="qw-prompt-head"><span style="font-size:13.5px;color:var(--ink-muted);">复制后替换为你的业务材料，在千问办公中直接发起任务</span><button type="button" class="qw-copy-btn" id="copyPromptBtn">复制提示词</button></div><pre class="qw-prompt-pre" id="promptContent">请按天猫商品投放表逐款配置全站推计划，核对各款日预算，保留出价与目标投产比要求，缺失参数先标为待确认。每款商品独立对应计划与预算，先完成配置检查，不直接创建或启动线上投放。要求如下：
+第一步 · 读取商品投放表
+读取天猫商品投放表.xlsx，提取商品ID、商品名称、日预算、出价要求及目标投产比。确认店铺、账户与商品范围，检查编码重复、参数缺失和资料冲突。不按名称相似合并商品，也不把一款参数复制给全部商品；实际表中没有的信息保持待确认。
+第二步 · 建立逐款计划对应
+按商品ID关联计划，形成商品、计划名称和独立参数清单。示例TM001轻跑鞋日预算300元、目标投产3.0；TM002帆布鞋200元、2.8；TM003通勤鞋400元、3.5，三款出价均待确认。以上是虚构示例，不作为通用投放建议或真实账户参数。
+第三步 · 配置并核对预算
+逐款将表中日预算填入对应配置，核对商品ID与预算没有错位。示例合计900元／日，表中预算与计划预算逐行一致。预算是配置上限，不是已发生广告消耗，也不能认定一定花满。发现单位、账户限额或总额冲突时先核对，不自行压缩或转移预算。
+第四步 · 保留出价与目标要求
+将出价方式、出价参数和目标投产比分开记录。缺失出价时明确待确认，不自行选择默认方式；目标投产比只表示要求，不保证实际收益。实际账户字段与输入资料不同，先按当前可用功能确认映射，不凭重构界面断言平台必然支持某个参数。
+第五步 · 完成创建前检查
+列出尚需确认的出价、起止日期、可投商品及同款已有计划。检查是否会重复创建、商品是否符合当前账户条件，不能因预算一致就跳过其他条件。资料或参数变更后重新核对。本次保留“待确认、未创建、未启动”状态，不自动新增观察周期、止损阈值或暂停规则。
+第六步 · 整理配置清单
+生成全站推计划_逐款配置清单.xlsx，包含商品ID、商品、计划、日预算、出价要求、目标投产比、核对结果及待确认事项。示例三款预算分别300、200、400元，出价待确认，清单状态与实际一致。不能把配置完成写成线上创建成功，也不假定Excel可直接导入平台。
+交付与边界要求
+核对文件可打开、商品对应正确、预算合计一致，交运营确认后再决定是否创建与启动。若后续明确授权实际创建，须逐款核验平台结果并防止重复；当前仅交付配置材料。未连接万相台时如实说明，不伪造计划ID、创建回执或投放结果，不增加网页或Skill。
+最终做到：一款一计划，预算不混用，缺失参数先确认，配置与实际投放分开。</pre></div></section>
+      <nav class="qw-pager" aria-label="上下篇案例">
+        <a href="ind-ecommerce-22.html"><span class="dir">← 上一个案例</span><span class="ttl">天猫短视频需求单</span></a>
+        <a href="ind-ecommerce-24.html"><span class="dir">下一个案例 →</span><span class="ttl">3个竞品如何做推广？</span></a>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="source-label">FDE 学院 · 千问办公案例与行业应用</div>
+    <div class="footer-links">
+      <a href="../../index.html">FDE 学院首页</a>
+      <a href="../../workbuddy.html">WorkBuddy 专区</a>
+      <a href="../../doubao/index.html">豆包工作专区</a>
+      <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../solutions.html">解决方案库</a>
+      <a href="../../quiz.html">FDE 练习</a>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+<script>
+const btn = document.getElementById('copyPromptBtn');
+if (btn) {
+  btn.addEventListener('click', async () => {
+    const txt = document.getElementById('promptContent')?.textContent || '';
+    try {
+      await navigator.clipboard.writeText(txt);
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => btn.textContent = '复制提示词', 1800);
+    } catch (e) {
+      btn.textContent = '请手动选中复制';
+    }
+  });
+}
+</script>
+</body>
+</html>
