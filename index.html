@@ -9,6 +9,18 @@
     .pill-db { background: #e6f0ff !important; color: #19386b !important; font-weight: 650 !important; padding: 3px 9px !important; }
     .pill-qw { background: #efe8ff !important; color: #43237d !important; font-weight: 650 !important; padding: 3px 9px !important; }
     .load-more-wrap { grid-column: 1 / -1; display: flex; justify-content: center; margin-top: 12px; }
+    body:has(> main > .hero) .hero-actions .btn:nth-child(3) {
+      padding-inline: 20px; background: transparent; border: 1px solid #bdbdb6; color: var(--ink); font-size: 14px;
+    }
+    body:has(> main > .hero) .hero-actions .btn:nth-child(3):hover {
+      background: #333533; border-color: #333533; color: #fff; text-decoration: none;
+    }
+    body:has(> main > .hero) .hero-actions .btn:nth-child(4) {
+      padding-inline: 4px; background: none; color: var(--muted); border-color: transparent; font-size: 13px;
+    }
+    body:has(> main > .hero) .hero-actions .btn:nth-child(4):hover {
+      background: none; border-color: transparent; color: var(--ink); text-decoration: underline; text-underline-offset: 4px;
+    }
   </style>
 </head>
 <body id="top">

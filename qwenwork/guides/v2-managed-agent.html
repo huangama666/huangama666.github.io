@@ -1,295 +1,15 @@
 <!doctype html>
-<html lang="zh-CN" id="top">
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>托管智能体（MA）｜千问办公使用指南 · FDE 学院</title>
-  <link rel="stylesheet" href="../../assets/site.css" />
-  <link rel="stylesheet" href="../../assets/official-content.css" />
-  <style>
-.qw-storyboard-wrap {
-  margin: 22px 0;
-  padding: 18px 20px;
-  background: var(--bg-subtle, #f4f2ec);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-}
-.qw-sb-head {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: .04em;
-  color: var(--ink-muted);
-  margin-bottom: 12px;
-}
-.demo-storyboard {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-.sb-frame {
-  margin: 0;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  overflow: hidden;
-}
-.sb-frame img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  background: #111;
-}
-.sb-frame figcaption {
-  padding: 8px 10px;
-  font-size: 12.5px;
-  color: var(--ink-muted);
-  font-weight: 600;
-}
-.qw-narration {
-  margin-top: 14px;
-  padding: 14px 16px;
-  background: #fff;
-  border-left: 3px solid var(--accent, #ffda3b);
-  border-radius: 0 10px 10px 0;
-}
-.qw-narration-title {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.qw-narration p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.75;
-  color: var(--ink-2, #333);
-}
-.qw-inline-img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  margin: 12px 0;
-  display: block;
-}
-.qw-ref-text {
-  font-weight: 600;
-  color: var(--ink);
-}
-.qw-prompt-box {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 18px 20px;
-  margin-top: 14px;
-}
-.qw-prompt-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.qw-prompt-pre {
-  margin: 0;
-  white-space: pre-wrap;
-  word-break: break-word;
-  font-family: var(--font-sans, system-ui, sans-serif);
-  font-size: 14.5px;
-  line-height: 1.75;
-  color: var(--ink);
-  background: var(--bg-subtle, #f6f4ee);
-  padding: 16px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-}
-.qw-copy-btn {
-  appearance: none;
-  border: 1px solid var(--ink);
-  background: var(--ink);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 7px 14px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform .15s ease, opacity .15s ease;
-}
-.qw-copy-btn:hover { opacity: .88; }
-.qw-step-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 14px;
-}
-.qw-step-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 16px;
-}
-.qw-step-card strong {
-  display: block;
-  font-size: 14px;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.qw-step-card p {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.65;
-  color: var(--ink-muted);
-}
-.qw-meta-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  margin: 20px 0 26px;
-}
-.qw-meta-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 16px;
-}
-.qw-meta-card .k {
-  font-size: 12px;
-  color: var(--ink-muted);
-  margin-bottom: 6px;
-}
-.qw-meta-card .v {
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.4;
-}
-.qw-pager {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 34px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
-}
-.qw-pager a {
-  display: block;
-  padding: 14px 16px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  text-decoration: none;
-  color: var(--ink);
-  transition: border-color .15s ease, transform .15s ease;
-}
-.qw-pager a:hover {
-  border-color: var(--ink);
-  transform: translateY(-1px);
-}
-.qw-pager .dir {
-  display: block;
-  font-size: 12px;
-  color: var(--ink-muted);
-  margin-bottom: 4px;
-}
-.qw-pager .ttl {
-  display: block;
-  font-size: 14.5px;
-  font-weight: 700;
-}
-.qw-layout {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 32px;
-  align-items: start;
-  padding: 28px 0 56px;
-}
-.qw-aside {
-  position: sticky;
-  top: 84px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 16px;
-  max-height: calc(100vh - 108px);
-  overflow-y: auto;
-}
-.qw-aside-title {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  color: var(--ink-muted);
-  margin-bottom: 10px;
-}
-.qw-toc-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.qw-toc-list a {
-  display: block;
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--ink-muted);
-  text-decoration: none;
-  padding: 4px 8px;
-  border-radius: 8px;
-}
-.qw-toc-list a:hover, .qw-toc-list a.current {
-  background: var(--bg-subtle, #f4f2ec);
-  color: var(--ink);
-  font-weight: 600;
-}
-.qw-article {
-  min-width: 0;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 32px 36px;
-}
-.qw-article h2 {
-  margin-top: 28px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
-  font-size: 21px;
-}
-.qw-article h3 {
-  margin-top: 20px;
-  font-size: 17px;
-}
-.qw-article p, .qw-article li {
-  font-size: 15.5px;
-  line-height: 1.82;
-  color: var(--ink-2, #2b2c2a);
-}
-.qw-article table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 16px 0;
-  font-size: 14px;
-}
-.qw-article th, .qw-article td {
-  border: 1px solid var(--border);
-  padding: 9px 12px;
-  text-align: left;
-}
-.qw-article th {
-  background: var(--bg-subtle, #f4f2ec);
-}
-@media (max-width: 960px) {
-  .qw-layout { grid-template-columns: 1fr; }
-  .qw-aside { position: static; max-height: none; }
-  .qw-article { padding: 22px 18px; }
-  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>托管智能体（MA） · 千问办公使用指南 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/official-content.css">
+  <link rel="stylesheet" href="../../doubao/assets/doubao-extra.css">
 </head>
-<body>
-<header class="site-header">
+<body id="top">
+  <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
     <nav class="nav" aria-label="站点导航">
@@ -303,106 +23,123 @@
     <a class="header-cta" href="../../analysis.html">学习图谱</a>
   </div>
 </header>
-<main class="container">
-  <div class="qw-layout">
-    <aside class="qw-aside">
-      <div class="qw-aside-title">本文目录</div>
-      <ul class="qw-toc-list"><li><a href="#manual-v2-managed-agent-section-1">一、功能简介</a></li><li><a href="#manual-v2-managed-agent-section-2">Managed Agent（MA）：把智能体接进企业的业务系统</a></li><li><a href="#manual-v2-managed-agent-section-3">二、核心价值与产品能力</a></li><li><a href="#manual-v2-managed-agent-section-4">三、合作案例</a></li><li><a href="#manual-v2-managed-agent-section-5">1️⃣销帮帮 × 千问办公｜在 CRM 里用 AI 准备客户拜访</a></li><li><a href="#manual-v2-managed-agent-section-6">四、如何使用托管智能体</a></li><li><a href="#manual-v2-managed-agent-section-7">Step 1｜开通开发者权限</a></li><li><a href="#manual-v2-managed-agent-section-8">Step 2｜创建工作空间</a></li><li><a href="#manual-v2-managed-agent-section-9">Step 3｜创建专属智能体</a></li><li><a href="#manual-v2-managed-agent-section-10">Step 4｜在线调试与效果验证</a></li><li><a href="#manual-v2-managed-agent-section-11">Step 5｜API 集成至企业应用</a></li><li><a href="#manual-v2-managed-agent-section-12">Step 6｜持续迭代与运营</a></li><li><a href="#manual-v2-managed-agent-section-13">五、快速开始</a></li></ul>
-      <div class="qw-aside-title" style="margin-top:18px;">同组指南 · 千问办公 2.0</div>
-      <ul class="qw-toc-list"><li><a href="v2-creativity.html" class="">创意</a></li><li><a href="v2-qw-apps.html" class="">千问办公应用</a></li><li><a href="v2-voice.html" class="">语音输入</a></li><li><a href="v2-cloud-tasks.html" class="">客户端发起云端任务</a></li><li><a href="v2-remote-control.html" class="">远程控制</a></li><li><a href="v2-auto-tasks.html" class="">自动任务</a></li><li><a href="v2-space.html" class="">资料空间</a></li><li><a href="v2-co-creation.html" class="">人机共创</a></li><li><a href="v2-collaboration.html" class="">协作与数字员工</a></li><li><a href="v2-managed-agent.html" class="current">托管智能体（MA）</a></li><li><a href="v2-ecosystem.html" class="">生态开放平台</a></li></ul>
-      <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border);">
-        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+  <main>
+    <div class="detail-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">千问办公专区</a><span class="sep">/</span>
+          <a href="../index.html#resources">使用指南 · 千问办公 2.0</a><span class="sep">/</span>
+          <span>托管智能体（MA）</span>
+        </div>
+        <h1>托管智能体（MA）</h1>
+        <p class="detail-sub">把业务规则、工具和技能配置成 Agent，云端托管运行，通过 API 接入企业已有业务系统。</p>
+        <div class="detail-meta">
+          <span class="pill pill-practice">官方使用指南</span>
+          <span class="pill pill-article">图文指南 · 16 张配图</span>
+          <span class="pill">千问办公 2.0</span>
+          <span class="pill">第 20 / 27 篇</span>
+        </div>
       </div>
-    </aside>
-    <article class="qw-article">
-      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
-        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
-        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
-        <span>使用指南 · 千问办公 2.0</span>
-      </div>
-      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">使用指南 · 千问办公 2.0</span>
-      <h1 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);line-height:1.25;">托管智能体（MA）</h1>
-      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 22px;">把业务规则、工具和技能配置成 Agent，云端托管运行，通过 API 接入企业已有业务系统。</p>
-      <div class="qw-guide-body">
-        <p>&gt; 全量上线时间：2026/11/27</p>
-<h2 id="manual-v2-managed-agent-section-1"><strong>一、功能简介</strong></h2>
-<h3 id="manual-v2-managed-agent-section-2"><strong>Managed Agent（MA）：把智能体接进企业的业务系统</strong></h3>
+    </div>
+
+    <div class="academy-article-html">
+      <div class="academy-article-layout">
+        <aside class="htmlTocContainer">
+          <div>本篇目录 (13)</div>
+          <div class="lesson-list" style="margin-bottom:18px"><a class="outline-link" href="#manual-v2-managed-agent-section-1" style="padding-left:11px">一、功能简介</a><a class="outline-link" href="#manual-v2-managed-agent-section-2" style="padding-left:22px">Managed Agent（MA）：把智能体接进企业的业务系统</a><a class="outline-link" href="#manual-v2-managed-agent-section-3" style="padding-left:11px">二、核心价值与产品能力</a><a class="outline-link" href="#manual-v2-managed-agent-section-4" style="padding-left:11px">三、合作案例</a><a class="outline-link" href="#manual-v2-managed-agent-section-5" style="padding-left:22px">1️⃣销帮帮 × 千问办公｜在 CRM 里用 AI 准备客户拜访</a><a class="outline-link" href="#manual-v2-managed-agent-section-6" style="padding-left:11px">四、如何使用托管智能体</a><a class="outline-link" href="#manual-v2-managed-agent-section-7" style="padding-left:22px">Step 1｜开通开发者权限</a><a class="outline-link" href="#manual-v2-managed-agent-section-8" style="padding-left:22px">Step 2｜创建工作空间</a><a class="outline-link" href="#manual-v2-managed-agent-section-9" style="padding-left:22px">Step 3｜创建专属智能体</a><a class="outline-link" href="#manual-v2-managed-agent-section-10" style="padding-left:22px">Step 4｜在线调试与效果验证</a><a class="outline-link" href="#manual-v2-managed-agent-section-11" style="padding-left:22px">Step 5｜API 集成至企业应用</a><a class="outline-link" href="#manual-v2-managed-agent-section-12" style="padding-left:22px">Step 6｜持续迭代与运营</a><a class="outline-link" href="#manual-v2-managed-agent-section-13" style="padding-left:11px">五、快速开始</a></div>
+          <hr class="db-side-divider">
+          <div style="font-weight:700;font-size:15px;margin-bottom:10px;color:var(--ink)">同组指南 · 千问办公 2.0 (11 篇)</div>
+          <div class="lesson-list"><a class="db-sibling-link" href="v2-creativity.html"><span class="sib-badge">01</span><span>创意</span></a><a class="db-sibling-link" href="v2-qw-apps.html"><span class="sib-badge">02</span><span>千问办公应用</span></a><a class="db-sibling-link" href="v2-voice.html"><span class="sib-badge">03</span><span>语音输入</span></a><a class="db-sibling-link" href="v2-cloud-tasks.html"><span class="sib-badge">04</span><span>客户端发起云端任务</span></a><a class="db-sibling-link" href="v2-remote-control.html"><span class="sib-badge">05</span><span>远程控制</span></a><a class="db-sibling-link" href="v2-auto-tasks.html"><span class="sib-badge">06</span><span>自动任务</span></a><a class="db-sibling-link" href="v2-space.html"><span class="sib-badge">07</span><span>资料空间</span></a><a class="db-sibling-link" href="v2-co-creation.html"><span class="sib-badge">08</span><span>人机共创</span></a><a class="db-sibling-link" href="v2-collaboration.html"><span class="sib-badge">09</span><span>协作与数字员工</span></a><a class="db-sibling-link active" href="v2-managed-agent.html"><span class="sib-badge">10</span><span>托管智能体（MA）</span></a><a class="db-sibling-link" href="v2-ecosystem.html"><span class="sib-badge">11</span><span>生态开放平台</span></a></div>
+        </aside>
+
+        <div class="htmlContentContainer">
+          <div class="db-context-bar">
+            <div><strong>千问办公官方使用指南</strong> — 千问办公 2.0（第 20 / 27 篇）</div>
+            <div class="db-context-links">
+              <a class="dl-btn" href="../index.html#resources">返回指南目录</a>
+              <a class="dl-btn" href="../../solutions.html?platform=qwenwork">浏览 244 个案例</a>
+            </div>
+          </div>
+          <div class="article-chapter-sec">
+            <section class="db-article-body">
+              <p>&gt; 全量上线时间：2026/11/27</p>
+<h2 id="manual-v2-managed-agent-section-1" class="sec-title">一、功能简介</h2>
+<h3 id="manual-v2-managed-agent-section-2" class="sub-title sub-sub">Managed Agent（MA）：把智能体接进企业的业务系统</h3>
 <p>千问办公托管智能体（Managed Agents，简称 MA），是面向企业及开发者的一站式智能体云端托管服务，支持智能体的快速构建、调试、部署与 API 集成，帮助企业将 AI 任务执行能力融入自身产品和业务流程。</p>
 <p>通过 MA，企业无需从零搭建智能体运行基础设施，即可将自身的业务知识、操作流程、技能及工具组合成专属智能体，并通过 API 接入 ERP、CRM、经营管理平台等现有业务系统，实现从理解业务需求、调用工具、执行任务到交付成果的完整链路。</p>
 <p><strong>适用对象</strong></p>
 <p>- 企业 IT 团队：为企业现有业务系统注入 AI 能力，降低智能体开发与维护成本。</p>
 <p>- 具备开发能力的业务团队：将专业知识和业务流程沉淀为可复用的智能体。</p>
 <p>- ISV 及解决方案伙伴：基于 MA 构建面向不同行业和客户的智能体应用，丰富自身产品能力。</p>
-<h2 id="manual-v2-managed-agent-section-3"><strong>二、核心价值与产品能力</strong></h2>
-<table><tr><th><strong>客户价值</strong></th><th><strong>对应产品能力</strong></th></tr><tr><td><strong>减少搭建和维护成本</strong>。企业可以直接使用云端运行环境，把研发精力放在业务逻辑和交付质量上。</td><td>云端运行环境、依赖预装、环境变量配置、会话和文件管理。</td></tr><tr><td><strong>按业务需求搭建专属智能体</strong>。把企业已有的业务规则、专业知识和操作流程用到智能体中，并连接所需的业务系统。</td><td>支持配置模型、系统指令、技能（Skill）、工具（MCP、CLI）和连接凭证。</td></tr><tr><td><strong>交付可直接使用的工作成果</strong>。智能体可以处理资料、执行任务、生成报告或其他文件。用户也可以在同一会话里补充要求、修改结果。</td><td>多轮会话、任务调整、工具调用、资料上传、文件生成和获取。</td></tr><tr><td><strong>在现有业务系统里使用 AI</strong>。员工可以在熟悉的业务页面发起任务、查看进度和获取结果。</td><td>通过 OpenAPI 接入企业自有产品，支持接收执行进度和结果（SSE 事件、Hooks）。</td></tr><tr><td><strong>持续改进效果并跟踪成本</strong>。企业可以查看任务执行情况、管理使用权限，并跟踪用量和账单。</td><td>工作空间、成员权限、智能体版本管理、执行记录、用量统计和账单回调。</td></tr></table>
-<h2 id="manual-v2-managed-agent-section-4"><strong>三、合作案例</strong></h2>
-<h3 id="manual-v2-managed-agent-section-5"><strong>1️⃣销帮帮 × 千问办公｜在 CRM 里用 AI 准备客户拜访</strong></h3>
+<h2 id="manual-v2-managed-agent-section-3" class="sec-title">二、核心价值与产品能力</h2>
+<div class="table-wrap"><table><tr><th><strong>客户价值</strong></th><th><strong>对应产品能力</strong></th></tr><tr><td><strong>减少搭建和维护成本</strong>。企业可以直接使用云端运行环境，把研发精力放在业务逻辑和交付质量上。</td><td>云端运行环境、依赖预装、环境变量配置、会话和文件管理。</td></tr><tr><td><strong>按业务需求搭建专属智能体</strong>。把企业已有的业务规则、专业知识和操作流程用到智能体中，并连接所需的业务系统。</td><td>支持配置模型、系统指令、技能（Skill）、工具（MCP、CLI）和连接凭证。</td></tr><tr><td><strong>交付可直接使用的工作成果</strong>。智能体可以处理资料、执行任务、生成报告或其他文件。用户也可以在同一会话里补充要求、修改结果。</td><td>多轮会话、任务调整、工具调用、资料上传、文件生成和获取。</td></tr><tr><td><strong>在现有业务系统里使用 AI</strong>。员工可以在熟悉的业务页面发起任务、查看进度和获取结果。</td><td>通过 OpenAPI 接入企业自有产品，支持接收执行进度和结果（SSE 事件、Hooks）。</td></tr><tr><td><strong>持续改进效果并跟踪成本</strong>。企业可以查看任务执行情况、管理使用权限，并跟踪用量和账单。</td><td>工作空间、成员权限、智能体版本管理、执行记录、用量统计和账单回调。</td></tr></table></div>
+<h2 id="manual-v2-managed-agent-section-4" class="sec-title">三、合作案例</h2>
+<h3 id="manual-v2-managed-agent-section-5" class="sub-title sub-sub">1️⃣销帮帮 × 千问办公｜在 CRM 里用 AI 准备客户拜访</h3>
 <p>销帮帮是杭州逍邦网络科技有限公司提供的 CRM 产品。据合作伙伴资料，销帮帮已服务 40 万家企业，覆盖 30 多个行业。通过千问办公托管智能体（MA），销帮帮在销售和主管的 AI 工作台中接入了千问办公 AI 助手。销售和主管可以围绕已有客户和商机直接提问、查看结果并继续追问。</p>
 <p><strong>典型场景｜拜访前，一键整理客户沟通清单</strong></p>
 <p>拜访前，销售通常要翻看客户、商机、报价、合同和历史跟进记录，再手工整理上次谈到哪里、这次要确认什么。新接手客户的销售尤其容易漏掉关键信息。</p>
 <p>销售在销帮帮 AI 工作台选择「沟通前做准备」，选定客户和分析重点，就可以问 AI：“上次沟通卡在哪？这次拜访应该谈什么？”</p>
 <p>AI 在授权范围内读取相关记录，整理出<strong>客户现状、上次卡点、本次沟通目标和待确认问题</strong>。销售可以在工作台继续追问，也可以点开依据，核对跟进时间、跟进人和原文，再确定拜访重点。</p>
-<img src="../media/images/808a8c130b04.jpg" alt="" loading="lazy" class="qw-inline-img" />
+<figure class="shot-img"><img src="../media/images/808a8c130b04.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
 <p><strong>更多场景</strong></p>
 <p>合作伙伴共梳理了 28 个业务场景，其中销售场景 16 个、主管场景 12 个，并提供 8 个可一键预填的开局场景。</p>
 <p>- <strong>停滞商机分析：</strong>销售可以找出商机迟迟未推进的原因，获取下一步跟进建议。</p>
 <p>- <strong>客户盘点：</strong>主管可以按客户活跃情况和商机阶段分组，确定优先跟进名单。</p>
 <p>- <strong>跟进巡检：</strong>主管可以按首次响应、有效跟进等标准检查团队表现，找出未达标的记录和需要沟通的问题。</p>
 <p><strong>权限与数据：</strong>AI 在现有 CRM 权限范围内读取和分析数据。用户可以指定分析口径并重新计算，CRM 记录的修改仍在原有流程中完成。</p>
-<img src="../media/images/72dc69fc21b6.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h2 id="manual-v2-managed-agent-section-6"><strong>四、如何使用托管智能体</strong></h2>
+<figure class="shot-img"><img src="../media/images/72dc69fc21b6.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h2 id="manual-v2-managed-agent-section-6" class="sec-title">四、如何使用托管智能体</h2>
 <p>从智能体创建、任务验证到业务系统集成，通过六个步骤完成专属智能体的构建与落地。</p>
-<img src="../media/images/7dc69190c3fc.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/52a78bd1267c.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/83e4822fca27.jpg" alt="" loading="lazy" class="qw-inline-img" />
+<figure class="shot-img"><img src="../media/images/7dc69190c3fc.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/52a78bd1267c.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/83e4822fca27.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
 <p>具体入口和操作步骤请查看使用指南。</p>
-<h3 id="manual-v2-managed-agent-section-7"><strong>Step 1｜开通开发者权限</strong></h3>
+<h3 id="manual-v2-managed-agent-section-7" class="sub-title sub-sub">Step 1｜开通开发者权限</h3>
 <p>企业管理员登录<strong>千问办公企业管理后台</strong>，为相关企业成员分配托管智能体开发者权限。</p>
-<img src="../media/images/255c13f1bbeb.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/1d2899f92284.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h3 id="manual-v2-managed-agent-section-8"><strong>Step 2｜创建工作空间</strong></h3>
+<figure class="shot-img"><img src="../media/images/255c13f1bbeb.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/1d2899f92284.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h3 id="manual-v2-managed-agent-section-8" class="sub-title sub-sub">Step 2｜创建工作空间</h3>
 <p>开发者登陆<strong>MA工作台</strong>，点击左上角 Workspace 选择器，选择已有空间或点击「创建 Workspace」，填写名称及说明，例如「门店经营分析」。</p>
-<img src="../media/images/2bb35e7c38a7.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h3 id="manual-v2-managed-agent-section-9"><strong>Step 3｜创建专属智能体</strong></h3>
+<figure class="shot-img"><img src="../media/images/2bb35e7c38a7.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h3 id="manual-v2-managed-agent-section-9" class="sub-title sub-sub">Step 3｜创建专属智能体</h3>
 <p>根据目标业务场景完成 Agent 配置：</p>
 <p>- 选择模型，配置系统指令及业务规则。</p>
 <p>- 绑定业务所需的 Skill、MCP 等工具。</p>
 <p>- 按需配置连接凭证及运行环境。</p>
-<img src="../media/images/e362e379fa78.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/3b0b9bdc3788.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/bcae6c4e7926.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h3 id="manual-v2-managed-agent-section-10"><strong>Step 4｜在线调试与效果验证</strong></h3>
+<figure class="shot-img"><img src="../media/images/e362e379fa78.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/3b0b9bdc3788.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/bcae6c4e7926.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h3 id="manual-v2-managed-agent-section-10" class="sub-title sub-sub">Step 4｜在线调试与效果验证</h3>
 <p>在控制台中创建会话，使用真实业务样本发起任务，查看智能体的回复、工具调用过程及最终产物。</p>
 <p>根据任务执行效果持续优化指令、技能和工具配置，验证智能体是否满足实际业务需求。</p>
 <p><strong>示例任务：</strong>根据提供的三家门店销售及库存数据，计算销售环比、库存覆盖天数，列出补货优先级、数据依据与待核实事项，并生成经营周报文件。</p>
-<img src="../media/images/50c03ab87960.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/fa606f83a8b4.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h3 id="manual-v2-managed-agent-section-11"><strong>Step 5｜API 集成至企业应用</strong></h3>
+<figure class="shot-img"><img src="../media/images/50c03ab87960.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/fa606f83a8b4.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h3 id="manual-v2-managed-agent-section-11" class="sub-title sub-sub">Step 5｜API 集成至企业应用</h3>
 <p>创建 Workspace API Key，由企业应用服务端调用 MA OpenAPI，将智能体接入现有业务系统。</p>
 <p>企业可根据自身业务需求设计交互方式，包括：</p>
 <p>- 在业务页面发起智能体任务。</p>
 <p>- 实时展示任务执行状态。</p>
 <p>- 获取智能体回复及生成的文件成果。</p>
 <p>- 支持用户继续补充需求、调整任务结果。</p>
-<img src="../media/images/6fc84ba71f62.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<img src="../media/images/7f054cb6e83d.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h3 id="manual-v2-managed-agent-section-12"><strong>Step 6｜持续迭代与运营</strong></h3>
+<figure class="shot-img"><img src="../media/images/6fc84ba71f62.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<figure class="shot-img"><img src="../media/images/7f054cb6e83d.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h3 id="manual-v2-managed-agent-section-12" class="sub-title sub-sub">Step 6｜持续迭代与运营</h3>
 <p>结合实际执行记录、任务效果及用量数据，持续优化智能体配置。根据业务需要接入 Hooks 和账单回调，实现进一步的业务流程衔接及成本管理。</p>
-<img src="../media/images/a3b18fbace21.jpg" alt="" loading="lazy" class="qw-inline-img" />
-<h2 id="manual-v2-managed-agent-section-13"><strong>五、快速开始</strong></h2>
+<figure class="shot-img"><img src="../media/images/a3b18fbace21.jpg" alt="托管智能体（MA）" loading="lazy"><figcaption>操作界面示意图（点击放大）</figcaption></figure>
+<h2 id="manual-v2-managed-agent-section-13" class="sec-title">五、快速开始</h2>
 <p>- 企业管理后台：https://qwenwork.cn/admin/managed-agents</p>
 <p>- MA 开发者控制台：https://managed-agent.qwenwork.cn/</p>
 <p>- 使用指南：【帮助文档】千问办公托管智能体</p>
-<p>- API 接入：千问办公托管智能体 OpenAPI 参考</p><p>内容来源：<span class="qw-ref-text">查看原始功能文档</span></p>
+<p>- API 接入：千问办公托管智能体 OpenAPI 参考</p><p>内容来源：<strong>查看原始功能文档</strong></p>
+            </section>
+          </div>
+          <nav class="db-pager" aria-label="上一篇与下一篇指南"><a class="db-pager-card prev" href="v2-collaboration.html"><span>← 上一篇指南</span><strong>协作与数字员工</strong></a><a class="db-pager-card next" href="v2-ecosystem.html"><span>下一篇指南 →</span><strong>生态开放平台</strong></a></nav>
+        </div>
       </div>
-      <nav class="qw-pager" aria-label="上下篇指南">
-        <a href="v2-collaboration.html"><span class="dir">← 上一篇指南</span><span class="ttl">协作与数字员工</span></a>
-        <a href="v2-ecosystem.html"><span class="dir">下一篇指南 →</span><span class="ttl">生态开放平台</span></a>
-      </nav>
-    </article>
-  </div>
-</main>
-<footer class="site-footer">
+    </div>
+  </main>
+  <footer class="site-footer">
   <div class="container footer-inner">
     <div class="source-label">FDE 学院 · 千问办公使用指南</div>
     <div class="footer-links">
@@ -416,5 +153,47 @@
     </div>
   </div>
 </footer>
+  
+  <div id="wb-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="图片放大"><img alt=""></div>
+  <script>
+    (function(){
+      const lb=document.getElementById('wb-lightbox'),lbImg=lb&&lb.querySelector('img');
+      if(lb&&lbImg){
+        document.addEventListener('click',e=>{
+          const trigger=e.target.closest('.shot, .demo-sb-item, .shot-img');
+          if(!trigger) return;
+          const img=trigger.tagName==='IMG'?trigger:trigger.querySelector('img');
+          if(!img||!img.src) return;
+          lbImg.src=img.src;
+          lbImg.alt=img.alt||'';
+          lb.classList.add('open');
+        });
+        lb.addEventListener('click',()=>lb.classList.remove('open'));
+        document.addEventListener('keydown',e=>{if(e.key==='Escape') lb.classList.remove('open');});
+      }
+      document.querySelectorAll('.copy-btn').forEach(btn=>{
+        btn.addEventListener('click',async()=>{
+          const box=btn.closest('.scene-prompt');
+          const pre=box&&box.querySelector('.scene-prompt-text');
+          const txt=pre?pre.textContent:'';
+          try{
+            await navigator.clipboard.writeText(txt);
+            const old=btn.textContent;
+            btn.textContent='已复制提示词 ✓';
+            setTimeout(()=>{btn.textContent=old;},1800);
+          }catch(err){
+            btn.textContent='请手动选中复制';
+          }
+        });
+      });
+      const tocLinks=Array.from(document.querySelectorAll('.article-toc-item, .outline-link'));
+      if(tocLinks.length){
+        tocLinks.forEach(a=>a.addEventListener('click',()=>{
+          tocLinks.forEach(x=>x.classList.remove('active'));
+          a.classList.add('active');
+        }));
+      }
+    })();
+  </script>
 </body>
 </html>

@@ -1,295 +1,15 @@
 <!doctype html>
-<html lang="zh-CN" id="top">
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」｜千问办公案例 · FDE 学院</title>
-  <link rel="stylesheet" href="../../assets/site.css" />
-  <link rel="stylesheet" href="../../assets/official-content.css" />
-  <style>
-.qw-storyboard-wrap {
-  margin: 22px 0;
-  padding: 18px 20px;
-  background: var(--bg-subtle, #f4f2ec);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-}
-.qw-sb-head {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: .04em;
-  color: var(--ink-muted);
-  margin-bottom: 12px;
-}
-.demo-storyboard {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-.sb-frame {
-  margin: 0;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  overflow: hidden;
-}
-.sb-frame img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  background: #111;
-}
-.sb-frame figcaption {
-  padding: 8px 10px;
-  font-size: 12.5px;
-  color: var(--ink-muted);
-  font-weight: 600;
-}
-.qw-narration {
-  margin-top: 14px;
-  padding: 14px 16px;
-  background: #fff;
-  border-left: 3px solid var(--accent, #ffda3b);
-  border-radius: 0 10px 10px 0;
-}
-.qw-narration-title {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.qw-narration p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.75;
-  color: var(--ink-2, #333);
-}
-.qw-inline-img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  margin: 12px 0;
-  display: block;
-}
-.qw-ref-text {
-  font-weight: 600;
-  color: var(--ink);
-}
-.qw-prompt-box {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 18px 20px;
-  margin-top: 14px;
-}
-.qw-prompt-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.qw-prompt-pre {
-  margin: 0;
-  white-space: pre-wrap;
-  word-break: break-word;
-  font-family: var(--font-sans, system-ui, sans-serif);
-  font-size: 14.5px;
-  line-height: 1.75;
-  color: var(--ink);
-  background: var(--bg-subtle, #f6f4ee);
-  padding: 16px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-}
-.qw-copy-btn {
-  appearance: none;
-  border: 1px solid var(--ink);
-  background: var(--ink);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 7px 14px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform .15s ease, opacity .15s ease;
-}
-.qw-copy-btn:hover { opacity: .88; }
-.qw-step-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 14px;
-}
-.qw-step-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 16px;
-}
-.qw-step-card strong {
-  display: block;
-  font-size: 14px;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.qw-step-card p {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.65;
-  color: var(--ink-muted);
-}
-.qw-meta-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  margin: 20px 0 26px;
-}
-.qw-meta-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 16px;
-}
-.qw-meta-card .k {
-  font-size: 12px;
-  color: var(--ink-muted);
-  margin-bottom: 6px;
-}
-.qw-meta-card .v {
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.4;
-}
-.qw-pager {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 34px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
-}
-.qw-pager a {
-  display: block;
-  padding: 14px 16px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  text-decoration: none;
-  color: var(--ink);
-  transition: border-color .15s ease, transform .15s ease;
-}
-.qw-pager a:hover {
-  border-color: var(--ink);
-  transform: translateY(-1px);
-}
-.qw-pager .dir {
-  display: block;
-  font-size: 12px;
-  color: var(--ink-muted);
-  margin-bottom: 4px;
-}
-.qw-pager .ttl {
-  display: block;
-  font-size: 14.5px;
-  font-weight: 700;
-}
-.qw-layout {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 32px;
-  align-items: start;
-  padding: 28px 0 56px;
-}
-.qw-aside {
-  position: sticky;
-  top: 84px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 16px;
-  max-height: calc(100vh - 108px);
-  overflow-y: auto;
-}
-.qw-aside-title {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  color: var(--ink-muted);
-  margin-bottom: 10px;
-}
-.qw-toc-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.qw-toc-list a {
-  display: block;
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--ink-muted);
-  text-decoration: none;
-  padding: 4px 8px;
-  border-radius: 8px;
-}
-.qw-toc-list a:hover, .qw-toc-list a.current {
-  background: var(--bg-subtle, #f4f2ec);
-  color: var(--ink);
-  font-weight: 600;
-}
-.qw-article {
-  min-width: 0;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 32px 36px;
-}
-.qw-article h2 {
-  margin-top: 28px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
-  font-size: 21px;
-}
-.qw-article h3 {
-  margin-top: 20px;
-  font-size: 17px;
-}
-.qw-article p, .qw-article li {
-  font-size: 15.5px;
-  line-height: 1.82;
-  color: var(--ink-2, #2b2c2a);
-}
-.qw-article table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 16px 0;
-  font-size: 14px;
-}
-.qw-article th, .qw-article td {
-  border: 1px solid var(--border);
-  padding: 9px 12px;
-  text-align: left;
-}
-.qw-article th {
-  background: var(--bg-subtle, #f4f2ec);
-}
-@media (max-width: 960px) {
-  .qw-layout { grid-template-columns: 1fr; }
-  .qw-aside { position: static; max-height: none; }
-  .qw-article { padding: 22px 18px; }
-  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 · 千问办公解决方案 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/official-content.css">
+  <link rel="stylesheet" href="../../doubao/assets/doubao-extra.css">
 </head>
-<body>
-<header class="site-header">
+<body id="top">
+  <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
     <nav class="nav" aria-label="站点导航">
@@ -303,32 +23,58 @@
     <a class="header-cta" href="../../analysis.html">学习图谱</a>
   </div>
 </header>
-<main class="container">
-  <div class="qw-layout">
-    <aside class="qw-aside">
-      <div class="qw-aside-title">本页导航</div>
-      <ul class="qw-toc-list"><li><a href="#sec-demo">操作演示图解</a></li><li><a href="#sec-overview">场景拆解与适用对象</a></li><li><a href="#sec-prompt">可直接使用的提示词</a></li></ul>
-      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
-        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
-        <a href="../../solutions.html?platform=qwenwork" style="font-size:13px;color:var(--ink-muted);text-decoration:none;">↗ 浏览三平台解决方案库</a>
+  <main>
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../../index.html">FDE 学院</a><span class="sep">/</span>
+        <a href="../index.html">千问办公专区</a><span class="sep">/</span>
+        <span>安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」</span>
       </div>
-    </aside>
-    <article class="qw-article">
-      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
-        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
-        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
-        <span>真实案例 · 看用户实战</span>
-      </div>
-      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">真实案例 · 看用户实战</span>
-      <h1 style="margin:0 0 12px;font-size:clamp(23px,3vw,32px);line-height:1.28;">安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」</h1>
-      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 18px;">以前安全培训靠发文件和集中考试，错题与学习记录都要手工整理。安全培训人员用千问办公搭了“智学通”，按岗位定时发新题、做错过的题和到期复习题。员工手机答题，部门管理员打开面板就能看本部门未答人员和错题排行。</p>
-      <div class="qw-meta-grid">
-        <div class="qw-meta-card"><div class="k">所属模块</div><div class="v">真实案例</div></div>
-        <div class="qw-meta-card"><div class="k">场景分类</div><div class="v">看用户实战</div></div>
-        <div class="qw-meta-card"><div class="k">适用对象</div><div class="v">HR / 教师 / 运营</div></div>
-        <div class="qw-meta-card"><div class="k">核心交付</div><div class="v">操作演示</div></div>
-      </div>
-      <section id="sec-demo"><div class="qw-storyboard-wrap"><div class="qw-sb-head">操作演示图解</div><div class="demo-storyboard"><figure class="sb-frame"><img src="../media/keyframes/f9d070485206_k01.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 — ① 场景与界面概览" loading="lazy" /><figcaption>① 场景与界面概览</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/f9d070485206_k02.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 — ② 核心操作步骤" loading="lazy" /><figcaption>② 核心操作步骤</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/f9d070485206_k03.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 — ③ 处理与执行过程" loading="lazy" /><figcaption>③ 处理与执行过程</figcaption></figure><figure class="sb-frame"><img src="../media/keyframes/f9d070485206_k04.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 — ④ 成果与交付展示" loading="lazy" /><figcaption>④ 成果与交付展示</figcaption></figure></div></div></section><section id="sec-overview"><h2>场景拆解与适用对象</h2><p>以前安全培训靠发文件和集中考试，错题与学习记录都要手工整理。安全培训人员用千问办公搭了“智学通”，按岗位定时发新题、做错过的题和到期复习题。员工手机答题，部门管理员打开面板就能看本部门未答人员和错题排行。</p><div style=margin-top:12px;><strong>适用岗位：</strong><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">HR</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">教师</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">运营</span></div><div style=margin-top:8px;><strong>任务类型：</strong><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">教育</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">做网站 &amp; 应用</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">钉钉集成</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">数据分析</span><span class="tag" style="margin:0 6px 6px 0;display:inline-block;">看用户实战</span></div></section><section id="sec-prompt"><h2>可直接使用的提示词</h2><div class="qw-prompt-box"><div class="qw-prompt-head"><span style="font-size:13.5px;color:var(--ink-muted);">复制后替换为你的业务材料，在千问办公中直接发起任务</span><button type="button" class="qw-copy-btn" id="copyPromptBtn">复制提示词</button></div><pre class="qw-prompt-pre" id="promptContent">请制作宜搭学习应用，未授权则做动态演示。
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><a class="pill pill-solution" href="../../solutions.html?platform=qwenwork&dim=scene&cat=看用户实战">看用户实战</a><a class="pill pill-solution" href="../../solutions.html?platform=qwenwork&dim=role&cat=HR">HR</a><a class="pill pill-solution" href="../../solutions.html?platform=qwenwork&dim=role&cat=教师">教师</a><a class="pill pill-solution" href="../../solutions.html?platform=qwenwork&dim=role&cat=运营">运营</a></div>
+    </div>
+
+    <div class="academy-scene-page">
+      <section class="scene-hero">
+        <div class="container">
+          <div class="scene-hero-inner">
+            <h1 class="scene-title">安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」</h1>
+            <span class="scene-ind">千问办公真实实战案例 · 案例 #105 / 244</span>
+            <p class="scene-standfirst"><span>以前安全培训靠发文件和集中考试，错题与学习记录都要手工整理。安全培训人员用千问办公搭了“智学通”，按岗位定时发新题、做错过的题和到期复习题。员工手机答题，部门管理员打开面板就能看本部门未答人员和错题排行。</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene-body">
+        <div class="container scene-layout">
+          <aside class="scene-side">
+            <nav class="article-toc article-toc-rail" aria-label="本页导航">
+              <div class="article-toc-label">方案导航</div>
+              <div class="article-toc-list"><a class="article-toc-item active" href="#scene-overview">场景概览</a><a class="article-toc-item" href="#scene-demo">操作演示图解</a><a class="article-toc-item" href="#scene-prompt">可直接使用的提示词</a><a class="article-toc-item" href="#scene-workflow">场景说明与实操要点</a></div>
+            </nav>
+          </aside>
+
+          <div id="wb-scene-content">
+            
+<div class="scene-sec" id="scene-overview">
+  <h2>场景概览</h2>
+  <div class="scene-grid">
+    <div class="scene-grid-cell"><h3>所属模块</h3><ul><li>跨岗位真实案例</li></ul></div>
+    <div class="scene-grid-cell"><h3>场景分类</h3><ul><li>看用户实战</li></ul></div>
+    <div class="scene-grid-cell"><h3>适用对象与岗位</h3><ul><li>HR</li><li>教师</li><li>运营</li></ul></div>
+    <div class="scene-grid-cell accent"><h3>核心交付与标签</h3><ul><li>操作演示</li><li>教育</li><li>做网站 &amp; 应用</li><li>钉钉集成</li></ul></div>
+  </div>
+</div>
+<div class="scene-sec" id="scene-demo">
+  <h2>操作演示图解</h2>
+  <p class="scene-lead">通过关键操作画面完整呈现千问办公从需求输入、任务执行到成果交付的全过程，点击任意画面可放大查看细节。</p>
+  <div class="demo-storyboard"><div class="demo-sb-head"><span>📷 演示过程分步图解 · 安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」</span><small>共 4 帧画面（点击放大）</small></div><div class="demo-sb-grid"><figure class="demo-sb-item"><img class="shot" src="../media/keyframes/f9d070485206_k01.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 步骤 1 · 场景与界面概览" loading="lazy"><figcaption>步骤 1 · 场景与界面概览</figcaption></figure><figure class="demo-sb-item"><img class="shot" src="../media/keyframes/f9d070485206_k02.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 步骤 2 · 核心操作流程" loading="lazy"><figcaption>步骤 2 · 核心操作流程</figcaption></figure><figure class="demo-sb-item"><img class="shot" src="../media/keyframes/f9d070485206_k03.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 步骤 3 · 自动执行与处理" loading="lazy"><figcaption>步骤 3 · 自动执行与处理</figcaption></figure><figure class="demo-sb-item"><img class="shot" src="../media/keyframes/f9d070485206_k04.jpg" alt="安全培训人员用千问办公，做了个全厂都能学的「手机答题学习系统」 步骤 4 · 成果交付展示" loading="lazy"><figcaption>步骤 4 · 成果交付展示</figcaption></figure></div></div>
+</div>
+<div class="scene-sec" id="scene-prompt">
+  <h2>可直接使用的提示词</h2>
+  <p class="scene-lead">点击下方按钮一键复制完整提示词，替换为你的真实文件、店铺或业务数据后在千问办公中直接执行。</p>
+  <div class="scene-prompt">
+    <span class="scene-prompt-label">Prompt · 千问办公复制即用</span>
+    <pre class="scene-prompt-text">请制作宜搭学习应用，未授权则做动态演示。
 核心功能模块：
 第一步·建表：题库、人员、题目状态、推送快照、设置、管理员、练习、反馈八表，未审题不推送。题库记录审核与版本，人员和部门关系完整，停用题不得进入正式推送。
 第二步·三池：每次新题、错题、记忆各1题；不足公开补位、不重复，答错入错题池，答对安排间隔复习。记录每题作答与改正次数，复习日期可追溯，补位时说明来源及选择理由。
@@ -339,15 +85,26 @@
 深蓝＋竞技蓝＋能量橙；大答题卡、醒目进度徽章、实色三池图，配色饱满协调，排版精美，信息层次清晰。
 技术与输出：
 交付应用或动态网页、数据库、三池规则与看板；验证流程“推题→答题→错题→复习→看板”。样例标注，真实通知须授权，原生框架不伪装；测试补位、幂等和权限，展示实际预览。使用时先展示数据来源与当前状态，关键操作提供清楚反馈和返回入口。
-呈现“每次三道题，把安全学习变成习惯”。</pre></div></section>
-      <nav class="qw-pager" aria-label="上下篇案例">
-        <a href="ugc-topic-circle-20261215-13.html"><span class="dir">← 上一个案例</span><span class="ttl">GIS制图人员用千问办公，做了一张展示全县乡镇、道路和河流的地图</span></a>
-        <a href="ugc-topic-circle-20261215-15.html"><span class="dir">下一个案例 →</span><span class="ttl">数据分析师用千问办公，做了个帮同事查数据、写报告的群聊助手</span></a>
-      </nav>
-    </article>
+呈现“每次三道题，把安全学习变成习惯”。</pre>
+    <div class="scene-prompt-actions">
+      <button class="btn btn-primary copy-btn" type="button">复制提示词</button>
+    </div>
   </div>
-</main>
-<footer class="site-footer">
+</div>
+<div class="scene-sec" id="scene-workflow">
+  <h2>场景说明与实操要点</h2>
+  <div class="scene-callout">
+    <span class="scene-callout-title">核心业务价值</span>
+    <p>以前安全培训靠发文件和集中考试，错题与学习记录都要手工整理。安全培训人员用千问办公搭了“智学通”，按岗位定时发新题、做错过的题和到期复习题。员工手机答题，部门管理员打开面板就能看本部门未答人员和错题排行。</p>
+  </div>
+</div>
+            <nav class="db-pager" aria-label="上一条与下一条方案"><a class="db-pager-card prev" href="ugc-topic-circle-20261215-13.html"><span>← 上一个案例</span><strong>GIS制图人员用千问办公，做了一张展示全县乡镇、道路和河流的地图</strong></a><a class="db-pager-card next" href="ugc-topic-circle-20261215-15.html"><span>下一个案例 →</span><strong>数据分析师用千问办公，做了个帮同事查数据、写报告的群聊助手</strong></a></nav>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
   <div class="container footer-inner">
     <div class="source-label">FDE 学院 · 千问办公案例与行业应用</div>
     <div class="footer-links">
@@ -361,20 +118,47 @@
     </div>
   </div>
 </footer>
-<script>
-const btn = document.getElementById('copyPromptBtn');
-if (btn) {
-  btn.addEventListener('click', async () => {
-    const txt = document.getElementById('promptContent')?.textContent || '';
-    try {
-      await navigator.clipboard.writeText(txt);
-      btn.textContent = '已复制 ✓';
-      setTimeout(() => btn.textContent = '复制提示词', 1800);
-    } catch (e) {
-      btn.textContent = '请手动选中复制';
-    }
-  });
-}
-</script>
+  
+  <div id="wb-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="图片放大"><img alt=""></div>
+  <script>
+    (function(){
+      const lb=document.getElementById('wb-lightbox'),lbImg=lb&&lb.querySelector('img');
+      if(lb&&lbImg){
+        document.addEventListener('click',e=>{
+          const trigger=e.target.closest('.shot, .demo-sb-item, .shot-img');
+          if(!trigger) return;
+          const img=trigger.tagName==='IMG'?trigger:trigger.querySelector('img');
+          if(!img||!img.src) return;
+          lbImg.src=img.src;
+          lbImg.alt=img.alt||'';
+          lb.classList.add('open');
+        });
+        lb.addEventListener('click',()=>lb.classList.remove('open'));
+        document.addEventListener('keydown',e=>{if(e.key==='Escape') lb.classList.remove('open');});
+      }
+      document.querySelectorAll('.copy-btn').forEach(btn=>{
+        btn.addEventListener('click',async()=>{
+          const box=btn.closest('.scene-prompt');
+          const pre=box&&box.querySelector('.scene-prompt-text');
+          const txt=pre?pre.textContent:'';
+          try{
+            await navigator.clipboard.writeText(txt);
+            const old=btn.textContent;
+            btn.textContent='已复制提示词 ✓';
+            setTimeout(()=>{btn.textContent=old;},1800);
+          }catch(err){
+            btn.textContent='请手动选中复制';
+          }
+        });
+      });
+      const tocLinks=Array.from(document.querySelectorAll('.article-toc-item, .outline-link'));
+      if(tocLinks.length){
+        tocLinks.forEach(a=>a.addEventListener('click',()=>{
+          tocLinks.forEach(x=>x.classList.remove('active'));
+          a.classList.add('active');
+        }));
+      }
+    })();
+  </script>
 </body>
 </html>

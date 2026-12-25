@@ -1,295 +1,15 @@
 <!doctype html>
-<html lang="zh-CN" id="top">
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>语音输入｜千问办公使用指南 · FDE 学院</title>
-  <link rel="stylesheet" href="../../assets/site.css" />
-  <link rel="stylesheet" href="../../assets/official-content.css" />
-  <style>
-.qw-storyboard-wrap {
-  margin: 22px 0;
-  padding: 18px 20px;
-  background: var(--bg-subtle, #f4f2ec);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-}
-.qw-sb-head {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: .04em;
-  color: var(--ink-muted);
-  margin-bottom: 12px;
-}
-.demo-storyboard {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-.sb-frame {
-  margin: 0;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  overflow: hidden;
-}
-.sb-frame img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  background: #111;
-}
-.sb-frame figcaption {
-  padding: 8px 10px;
-  font-size: 12.5px;
-  color: var(--ink-muted);
-  font-weight: 600;
-}
-.qw-narration {
-  margin-top: 14px;
-  padding: 14px 16px;
-  background: #fff;
-  border-left: 3px solid var(--accent, #ffda3b);
-  border-radius: 0 10px 10px 0;
-}
-.qw-narration-title {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.qw-narration p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.75;
-  color: var(--ink-2, #333);
-}
-.qw-inline-img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  margin: 12px 0;
-  display: block;
-}
-.qw-ref-text {
-  font-weight: 600;
-  color: var(--ink);
-}
-.qw-prompt-box {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 18px 20px;
-  margin-top: 14px;
-}
-.qw-prompt-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.qw-prompt-pre {
-  margin: 0;
-  white-space: pre-wrap;
-  word-break: break-word;
-  font-family: var(--font-sans, system-ui, sans-serif);
-  font-size: 14.5px;
-  line-height: 1.75;
-  color: var(--ink);
-  background: var(--bg-subtle, #f6f4ee);
-  padding: 16px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-}
-.qw-copy-btn {
-  appearance: none;
-  border: 1px solid var(--ink);
-  background: var(--ink);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 7px 14px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform .15s ease, opacity .15s ease;
-}
-.qw-copy-btn:hover { opacity: .88; }
-.qw-step-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 14px;
-}
-.qw-step-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 16px;
-}
-.qw-step-card strong {
-  display: block;
-  font-size: 14px;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.qw-step-card p {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.65;
-  color: var(--ink-muted);
-}
-.qw-meta-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  margin: 20px 0 26px;
-}
-.qw-meta-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 16px;
-}
-.qw-meta-card .k {
-  font-size: 12px;
-  color: var(--ink-muted);
-  margin-bottom: 6px;
-}
-.qw-meta-card .v {
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.4;
-}
-.qw-pager {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 34px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
-}
-.qw-pager a {
-  display: block;
-  padding: 14px 16px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  text-decoration: none;
-  color: var(--ink);
-  transition: border-color .15s ease, transform .15s ease;
-}
-.qw-pager a:hover {
-  border-color: var(--ink);
-  transform: translateY(-1px);
-}
-.qw-pager .dir {
-  display: block;
-  font-size: 12px;
-  color: var(--ink-muted);
-  margin-bottom: 4px;
-}
-.qw-pager .ttl {
-  display: block;
-  font-size: 14.5px;
-  font-weight: 700;
-}
-.qw-layout {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 32px;
-  align-items: start;
-  padding: 28px 0 56px;
-}
-.qw-aside {
-  position: sticky;
-  top: 84px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 16px;
-  max-height: calc(100vh - 108px);
-  overflow-y: auto;
-}
-.qw-aside-title {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  color: var(--ink-muted);
-  margin-bottom: 10px;
-}
-.qw-toc-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.qw-toc-list a {
-  display: block;
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--ink-muted);
-  text-decoration: none;
-  padding: 4px 8px;
-  border-radius: 8px;
-}
-.qw-toc-list a:hover, .qw-toc-list a.current {
-  background: var(--bg-subtle, #f4f2ec);
-  color: var(--ink);
-  font-weight: 600;
-}
-.qw-article {
-  min-width: 0;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 32px 36px;
-}
-.qw-article h2 {
-  margin-top: 28px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
-  font-size: 21px;
-}
-.qw-article h3 {
-  margin-top: 20px;
-  font-size: 17px;
-}
-.qw-article p, .qw-article li {
-  font-size: 15.5px;
-  line-height: 1.82;
-  color: var(--ink-2, #2b2c2a);
-}
-.qw-article table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 16px 0;
-  font-size: 14px;
-}
-.qw-article th, .qw-article td {
-  border: 1px solid var(--border);
-  padding: 9px 12px;
-  text-align: left;
-}
-.qw-article th {
-  background: var(--bg-subtle, #f4f2ec);
-}
-@media (max-width: 960px) {
-  .qw-layout { grid-template-columns: 1fr; }
-  .qw-aside { position: static; max-height: none; }
-  .qw-article { padding: 22px 18px; }
-  .qw-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .demo-storyboard, .qw-step-grid, .qw-pager { grid-template-columns: 1fr; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>语音输入 · 千问办公使用指南 · FDE 学院</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/official-content.css">
+  <link rel="stylesheet" href="../../doubao/assets/doubao-extra.css">
 </head>
-<body>
-<header class="site-header">
+<body id="top">
+  <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="../../index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
     <nav class="nav" aria-label="站点导航">
@@ -303,31 +23,49 @@
     <a class="header-cta" href="../../analysis.html">学习图谱</a>
   </div>
 </header>
-<main class="container">
-  <div class="qw-layout">
-    <aside class="qw-aside">
-      <div class="qw-aside-title">本文目录</div>
-      <ul class="qw-toc-list"><li><a href="#manual-v2-voice-section-1">一、产品简介</a></li><li><a href="#manual-v2-voice-section-2">二、功能介绍</a></li><li><a href="#manual-v2-voice-section-3">三、适配人群</a></li><li><a href="#manual-v2-voice-section-4">四、使用场景</a></li><li><a href="#manual-v2-voice-section-5">口述术语密集的专业内容，术语和中英混合都识别得准</a></li><li><a href="#manual-v2-voice-section-6">会议纪要口述复盘，填充词和话题跳转都理得顺</a></li><li><a href="#manual-v2-voice-section-7">通勤外出时用手机语音安排任务</a></li></ul>
-      <div class="qw-aside-title" style="margin-top:18px;">同组指南 · 千问办公 2.0</div>
-      <ul class="qw-toc-list"><li><a href="v2-creativity.html" class="">创意</a></li><li><a href="v2-qw-apps.html" class="">千问办公应用</a></li><li><a href="v2-voice.html" class="current">语音输入</a></li><li><a href="v2-cloud-tasks.html" class="">客户端发起云端任务</a></li><li><a href="v2-remote-control.html" class="">远程控制</a></li><li><a href="v2-auto-tasks.html" class="">自动任务</a></li><li><a href="v2-space.html" class="">资料空间</a></li><li><a href="v2-co-creation.html" class="">人机共创</a></li><li><a href="v2-collaboration.html" class="">协作与数字员工</a></li><li><a href="v2-managed-agent.html" class="">托管智能体（MA）</a></li><li><a href="v2-ecosystem.html" class="">生态开放平台</a></li></ul>
-      <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border);">
-        <a href="../index.html" style="font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;">← 返回千问办公专区</a>
+  <main>
+    <div class="detail-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">千问办公专区</a><span class="sep">/</span>
+          <a href="../index.html#resources">使用指南 · 千问办公 2.0</a><span class="sep">/</span>
+          <span>语音输入</span>
+        </div>
+        <h1>语音输入</h1>
+        <p class="detail-sub">语音输入能力全新升级：转写接近实时，术语、人名与中英混合识别更准，自动结合会话热词并精准润色。</p>
+        <div class="detail-meta">
+          <span class="pill pill-practice">官方使用指南</span>
+          <span class="pill pill-article">图文指南 · 1 张配图</span>
+          <span class="pill">千问办公 2.0</span>
+          <span class="pill">第 13 / 27 篇</span>
+        </div>
       </div>
-    </aside>
-    <article class="qw-article">
-      <div class="breadcrumb" style="margin-bottom:14px;font-size:13px;color:var(--ink-muted);">
-        <a href="../../index.html" style="color:inherit;">FDE 学院</a> /
-        <a href="../index.html" style="color:inherit;">千问办公专区</a> /
-        <span>使用指南 · 千问办公 2.0</span>
-      </div>
-      <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">使用指南 · 千问办公 2.0</span>
-      <h1 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);line-height:1.25;">语音输入</h1>
-      <p style="font-size:16px;color:var(--ink-muted);line-height:1.7;margin:0 0 22px;">语音输入能力全新升级：转写接近实时，术语、人名与中英混合识别更准，自动结合会话热词并精准润色。</p>
-      <div class="qw-guide-body">
-        <h2 id="manual-v2-voice-section-1"><span><strong>一、产品简介</strong></span></h2>
+    </div>
+
+    <div class="academy-article-html">
+      <div class="academy-article-layout">
+        <aside class="htmlTocContainer">
+          <div>本篇目录 (7)</div>
+          <div class="lesson-list" style="margin-bottom:18px"><a class="outline-link" href="#manual-v2-voice-section-1" style="padding-left:11px">一、产品简介</a><a class="outline-link" href="#manual-v2-voice-section-2" style="padding-left:11px">二、功能介绍</a><a class="outline-link" href="#manual-v2-voice-section-3" style="padding-left:11px">三、适配人群</a><a class="outline-link" href="#manual-v2-voice-section-4" style="padding-left:11px">四、使用场景</a><a class="outline-link" href="#manual-v2-voice-section-5" style="padding-left:22px">口述术语密集的专业内容，术语和中英混合都识别得准</a><a class="outline-link" href="#manual-v2-voice-section-6" style="padding-left:22px">会议纪要口述复盘，填充词和话题跳转都理得顺</a><a class="outline-link" href="#manual-v2-voice-section-7" style="padding-left:22px">通勤外出时用手机语音安排任务</a></div>
+          <hr class="db-side-divider">
+          <div style="font-weight:700;font-size:15px;margin-bottom:10px;color:var(--ink)">同组指南 · 千问办公 2.0 (11 篇)</div>
+          <div class="lesson-list"><a class="db-sibling-link" href="v2-creativity.html"><span class="sib-badge">01</span><span>创意</span></a><a class="db-sibling-link" href="v2-qw-apps.html"><span class="sib-badge">02</span><span>千问办公应用</span></a><a class="db-sibling-link active" href="v2-voice.html"><span class="sib-badge">03</span><span>语音输入</span></a><a class="db-sibling-link" href="v2-cloud-tasks.html"><span class="sib-badge">04</span><span>客户端发起云端任务</span></a><a class="db-sibling-link" href="v2-remote-control.html"><span class="sib-badge">05</span><span>远程控制</span></a><a class="db-sibling-link" href="v2-auto-tasks.html"><span class="sib-badge">06</span><span>自动任务</span></a><a class="db-sibling-link" href="v2-space.html"><span class="sib-badge">07</span><span>资料空间</span></a><a class="db-sibling-link" href="v2-co-creation.html"><span class="sib-badge">08</span><span>人机共创</span></a><a class="db-sibling-link" href="v2-collaboration.html"><span class="sib-badge">09</span><span>协作与数字员工</span></a><a class="db-sibling-link" href="v2-managed-agent.html"><span class="sib-badge">10</span><span>托管智能体（MA）</span></a><a class="db-sibling-link" href="v2-ecosystem.html"><span class="sib-badge">11</span><span>生态开放平台</span></a></div>
+        </aside>
+
+        <div class="htmlContentContainer">
+          <div class="db-context-bar">
+            <div><strong>千问办公官方使用指南</strong> — 千问办公 2.0（第 13 / 27 篇）</div>
+            <div class="db-context-links">
+              <a class="dl-btn" href="../index.html#resources">返回指南目录</a>
+              <a class="dl-btn" href="../../solutions.html?platform=qwenwork">浏览 244 个案例</a>
+            </div>
+          </div>
+          <div class="article-chapter-sec">
+            <section class="db-article-body">
+              <h2 id="manual-v2-voice-section-1" class="sec-title">一、产品简介</h2>
 <p>千问办公语音输入进一步升级，转写速度更快、接近实时，专业术语、项目名、人名和中英混合内容的识别准确率也明显提升。识别时会自动结合当前会话内容和行业热词来分辨同音词，让结果更贴合正在讨论的主题，并在此基础上精准润色，保留原意和数字、限制条件等关键信息的同时，把口语表达整理成通顺规整的文字。</p>
-<p><img src="../media/images/bdb7a1595311.jpg" alt="image.png" loading="lazy" class="qw-inline-img" /></p>
-<h2 id="manual-v2-voice-section-2"><span><strong>二、功能介绍</strong></span></h2>
+<figure class="shot-img"><figcaption>image（点击放大）</figcaption></figure>
+<h2 id="manual-v2-voice-section-2" class="sec-title">二、功能介绍</h2>
 <ol>
 <li><strong>转写速度大幅提升，边说边出字</strong>
 <ul>
@@ -350,7 +88,7 @@
 </ul>
 </li>
 </ol>
-<h2 id="manual-v2-voice-section-3"><span><strong>三、适配人群</strong></span></h2>
+<h2 id="manual-v2-voice-section-3" class="sec-title">三、适配人群</h2>
 <hr/>
 <p>适配人群</p>
 <hr/>
@@ -366,25 +104,24 @@
 <p>已有钉钉账号并关联千问办公的用户</p>
 <hr/>
 <hr/>
-<h2 id="manual-v2-voice-section-4"><span><strong>四、使用场景</strong></span></h2>
-<h3 id="manual-v2-voice-section-5">口述术语密集的专业内容，术语和中英混合都识别得准</h3>
+<h2 id="manual-v2-voice-section-4" class="sec-title">四、使用场景</h2>
+<h3 id="manual-v2-voice-section-5" class="sub-title sub-sub">口述术语密集的专业内容，术语和中英混合都识别得准</h3>
 <p><span>识别时自动结合会话名称、已聊过的内容和高频词分辨同音词，上下文里出现过的词不会被写成同音的别的字；内置办公领域常用词，Excel 等英文词、专业术语、人名和中英混合内容的识别率明显更高，当前任务里聊到的内容还会自动成为临时热词，关联钉钉账号的用户同时复用钉钉侧积累的行业词和品牌词。</span></p>
 <p><strong>痛点</strong>口述技术方案或业务内容时，术语、项目名、中英夹杂的词经常被识别成同音错字，说完还得逐个改回去。<strong>演示视频</strong></p>
-<h3 id="manual-v2-voice-section-6">会议纪要口述复盘，填充词和话题跳转都理得顺</h3>
+<h3 id="manual-v2-voice-section-6" class="sub-title sub-sub">会议纪要口述复盘，填充词和话题跳转都理得顺</h3>
 <p>长段口述难免混着大量「嗯」「那个」「就是说」，一个人说话常常两三个话题搅在一起。整理转写文字时会自动去掉这些填充词，把散开的内容按话题归并排序，随口说完的会议内容也能出一份干净、可直接进入编辑的纪要初稿。</p>
 <p><strong>痛点</strong>会议内容要变成纪要或行动清单，对着转写稿先删「嗯」再拆话题，整理花的时间经常比开会本身还长。<strong>演示视频</strong></p>
-<h3 id="manual-v2-voice-section-7">通勤外出时用手机语音安排任务</h3>
+<h3 id="manual-v2-voice-section-7" class="sub-title sub-sub">通勤外出时用手机语音安排任务</h3>
 <p>移动端同样支持按住说话，通勤、外出时不用停下来打字，直接把任务说出来，转写接近实时，整理后的文字回填输入框，确认后发送即可把任务交出去，路上也能把工作安排清楚。</p>
-<p><strong>痛点</strong>在外出、通勤路上，手机打长段需求不方便，任务只能回到工位再安排。<strong>演示视频怎么做</strong>：在钉钉里打开手机端千问办公，按住说话，松手后文字回填到输入框，确认再发送，和桌面端是同样的识别与整理效果。</p><p>内容来源：<span class="qw-ref-text">查看原始功能文档</span></p>
+<p><strong>痛点</strong>在外出、通勤路上，手机打长段需求不方便，任务只能回到工位再安排。<strong>演示视频怎么做</strong>：在钉钉里打开手机端千问办公，按住说话，松手后文字回填到输入框，确认再发送，和桌面端是同样的识别与整理效果。</p><p>内容来源：<strong>查看原始功能文档</strong></p>
+            </section>
+          </div>
+          <nav class="db-pager" aria-label="上一篇与下一篇指南"><a class="db-pager-card prev" href="v2-qw-apps.html"><span>← 上一篇指南</span><strong>千问办公应用</strong></a><a class="db-pager-card next" href="v2-cloud-tasks.html"><span>下一篇指南 →</span><strong>客户端发起云端任务</strong></a></nav>
+        </div>
       </div>
-      <nav class="qw-pager" aria-label="上下篇指南">
-        <a href="v2-qw-apps.html"><span class="dir">← 上一篇指南</span><span class="ttl">千问办公应用</span></a>
-        <a href="v2-cloud-tasks.html"><span class="dir">下一篇指南 →</span><span class="ttl">客户端发起云端任务</span></a>
-      </nav>
-    </article>
-  </div>
-</main>
-<footer class="site-footer">
+    </div>
+  </main>
+  <footer class="site-footer">
   <div class="container footer-inner">
     <div class="source-label">FDE 学院 · 千问办公使用指南</div>
     <div class="footer-links">
@@ -398,5 +135,47 @@
     </div>
   </div>
 </footer>
+  
+  <div id="wb-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="图片放大"><img alt=""></div>
+  <script>
+    (function(){
+      const lb=document.getElementById('wb-lightbox'),lbImg=lb&&lb.querySelector('img');
+      if(lb&&lbImg){
+        document.addEventListener('click',e=>{
+          const trigger=e.target.closest('.shot, .demo-sb-item, .shot-img');
+          if(!trigger) return;
+          const img=trigger.tagName==='IMG'?trigger:trigger.querySelector('img');
+          if(!img||!img.src) return;
+          lbImg.src=img.src;
+          lbImg.alt=img.alt||'';
+          lb.classList.add('open');
+        });
+        lb.addEventListener('click',()=>lb.classList.remove('open'));
+        document.addEventListener('keydown',e=>{if(e.key==='Escape') lb.classList.remove('open');});
+      }
+      document.querySelectorAll('.copy-btn').forEach(btn=>{
+        btn.addEventListener('click',async()=>{
+          const box=btn.closest('.scene-prompt');
+          const pre=box&&box.querySelector('.scene-prompt-text');
+          const txt=pre?pre.textContent:'';
+          try{
+            await navigator.clipboard.writeText(txt);
+            const old=btn.textContent;
+            btn.textContent='已复制提示词 ✓';
+            setTimeout(()=>{btn.textContent=old;},1800);
+          }catch(err){
+            btn.textContent='请手动选中复制';
+          }
+        });
+      });
+      const tocLinks=Array.from(document.querySelectorAll('.article-toc-item, .outline-link'));
+      if(tocLinks.length){
+        tocLinks.forEach(a=>a.addEventListener('click',()=>{
+          tocLinks.forEach(x=>x.classList.remove('active'));
+          a.classList.add('active');
+        }));
+      }
+    })();
+  </script>
 </body>
 </html>
