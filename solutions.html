@@ -47,9 +47,7 @@
       font-size: 13px;
       color: var(--muted);
     }
-    .platform-btn[aria-pressed="true"] .pf-sub {
-      color: #3a3723;
-    }
+    .platform-btn[aria-pressed="true"] .pf-sub { color: #3a3723; }
     .platform-btn .pf-count {
       flex: none;
       text-align: right;
@@ -66,9 +64,7 @@
       font-weight: 600;
       color: var(--muted);
     }
-    .platform-btn[aria-pressed="true"] .pf-count small {
-      color: #3a3723;
-    }
+    .platform-btn[aria-pressed="true"] .pf-count small { color: #3a3723; }
     .platform-notice {
       margin: -10px 0 22px;
       padding: 12px 16px;
@@ -80,12 +76,6 @@
       display: none;
     }
     .platform-notice.show { display: block; }
-    .platform-notice a {
-      font-weight: 650;
-      text-decoration: underline;
-      text-decoration-color: #d6af14;
-      text-underline-offset: 3px;
-    }
     @media (max-width: 760px) {
       .platform-switch { grid-template-columns: 1fr; }
     }
@@ -110,7 +100,7 @@
       <div class="container">
         <div class="breadcrumb"><a href="index.html">FDE 学院</a><span class="sep">/</span><span>双平台解决方案库</span></div>
         <h1>工作场景解决方案库</h1>
-        <p class="detail-sub">独立分区收录 WorkBuddy（278 条）与豆包工作（已收录 50 条 / 官方全库 314 条）真实业务方案，按平台、行业、职能与场景检索并一键复用提示词与技能。</p>
+        <p class="detail-sub">独立分区收录 WorkBuddy（278 条）与豆包工作（已收录 50 条 / 共 314 条）真实业务方案；所有演示视频均已转为站内高清图解与去水词图文说明，点击即可直接学习复用，无需跳转外部网站。</p>
       </div>
     </div>
 
@@ -127,14 +117,14 @@
           <button type="button" class="platform-btn" data-platform="doubao" aria-pressed="false">
             <div>
               <span class="pf-title">豆包工作解决方案库</span>
-              <span class="pf-sub">官方灵感库真实案例 · 含完整提示词、技能与演示入口</span>
+              <span class="pf-sub">全站内图文还原 · 含 5 帧演示图解、去水词语音与完整提示词</span>
             </div>
             <div class="pf-count">50<small>已收录 / 共 314</small></div>
           </button>
         </div>
 
         <div id="doubao-notice" class="platform-notice">
-          当前已收录豆包工作官方灵感库<strong>首批 50 条</strong>热门实战解决方案（官方全库共 314 条，支持按 50 条/批持续扩充）。点击任意卡片可查看完整提示词、调用技能与官方演示视频，或前往 <a href="https://bytedance.feishuapp.com/app/app_17bcpgp1v96/all" target="_blank" rel="noopener noreferrer">豆包工作官方灵感库 ↗</a>。
+          当前已完成豆包工作<strong>首批 50 条</strong>实战解决方案的站内全量图文还原（共 314 条，按 50 条/批持续更新）。每条方案均包含本地高清演示分步图解、去水词语音还原与一键复制提示词，全程站内阅读不跳转外部网站。
         </div>
 
         <div class="toolbar">
@@ -155,7 +145,7 @@
 
   <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="source-label">FDE 学院 · 双平台解决方案库　<a href="https://www.workbuddy.cn/academy" target="_blank" rel="noopener noreferrer">WorkBuddy 官方学院 ↗</a> · <a href="https://bytedance.feishuapp.com/app/app_17bcpgp1v96/all" target="_blank" rel="noopener noreferrer">豆包工作官方灵感库 ↗</a></div>
+    <div class="source-label">FDE 学院 · 双平台解决方案库（WorkBuddy + 豆包工作）</div>
     <div class="footer-links">
       <a href="index.html">FDE 学院首页</a>
       <a href="workbuddy.html">WorkBuddy 专区</a>
@@ -247,7 +237,7 @@
         });
         const pfName=state.platform==='doubao'?'豆包工作':'WorkBuddy';
         countEl.textContent=`[${pfName}专区] 显示 ${rows.length} 条方案 / 共 ${d.items.length} 条`;
-        const linkText=state.platform==='doubao'?'查看提示词、技能与演示':'查看完整方案与附件';
+        const linkText=state.platform==='doubao'?'查看图文演示与提示词':'查看完整方案与附件';
         gridEl.innerHTML=rows.length?rows.map(x=>`
           <a class="sol-item-card" href="${esc(x.url)}">
             <div class="tag-row">${x.tags.slice(0,4).map(t=>`<span class="mini-tag">${esc(t.name)}</span>`).join('')}</div>
