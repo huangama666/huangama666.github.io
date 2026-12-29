@@ -32,7 +32,7 @@
           <span>豆包 CLI 命令参考</span>
         </div>
         <h1>豆包 CLI 命令参考</h1>
-        <p class="detail-sub">一、简介 安装豆包 CLI 后，你可以通过终端命令执行任务、管理会话和调整设置。本文汇总了系统终端命令，供你查阅其用法与说明。 注：豆包 CLI 在终端的交互模式和非交互模式下，可用的命令不同。有关两种交互模式的具体信息，请参考在终端中使用豆包 CLI。 二、说明 交互模式命令 在系统终端运行 do</p>
+        <p class="detail-sub">安装豆包 CLI 后，你可以通过终端命令执行任务、管理会话和调整设置。本文汇总了系统终端命令，供你查阅其用法与说明。 注：豆包 CLI 在终端的交互模式和非交互模式下，可用的命令不同。有关两种交互模式的具体信息，请参考在终端中使用豆包 CLI。 二、说明 交互模式命令 在系统终端运行 do</p>
         <div class="detail-meta">
           <span class="pill pill-practice">官方文档</span>
           <span class="pill pill-article">图文教程 · 约 1,888 字</span>
@@ -63,7 +63,7 @@
               <strong>第四层 · 开发者与企业治理层 · 阶段 07</strong> — 7.1 豆包 CLI 终端 AI 助手（Excel 第 42 行）
             </div>
             <div class="db-context-links">
-              <a class="dl-btn" href="https://www.doubao.com/work/docs/zh-cn/articles/376493082444-cli-commands" target="_blank" rel="noopener noreferrer">官方原文链接 ↗</a>
+              
               <a class="dl-btn" href="../analysis.html#mod-21">返回学习图谱</a>
             </div>
           </div>
@@ -74,56 +74,145 @@
 注：豆包 CLI 在终端的交互模式和非交互模式下，可用的命令不同。有关两种交互模式的具体信息，请参考<a href="row-041.html">在终端中使用豆包 CLI</a>。</p>
 <h2 id="sec-2" class="sec-title">二、说明</h2>
 <h3 id="sec-3" class="sub-title sub-sub">交互模式命令</h3>
-<p>在系统终端运行 doubao，进入交互界面后，你可以在输入区输入以下命令。
-| 命令 | 说明 |
-| --- | --- |
-| /new | 创建新会话。 |
-| /resume | 恢复历史会话，支持跨设备恢复。 |
-| /exit | 退出当前会话。 |
-| /logout | 退出当前账号。 |
-| /model | 设置当前使用的模型。 |
-| /permissions | 选择豆包编辑文件和访问互联网时采用的权限策略：始终询问、按需询问或全部允许。 |
-| /skills | 查看和选择云端或本地 Skills。 |
-| /status | 查看账号和会话状态。 |
-| /help | 查看所有的命令和快捷键说明。 |</p>
+<p>在系统终端运行 doubao，进入交互界面后，你可以在输入区输入以下命令。</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/new</td>
+<td>创建新会话。</td>
+</tr>
+<tr>
+<td>/resume</td>
+<td>恢复历史会话，支持跨设备恢复。</td>
+</tr>
+<tr>
+<td>/exit</td>
+<td>退出当前会话。</td>
+</tr>
+<tr>
+<td>/logout</td>
+<td>退出当前账号。</td>
+</tr>
+<tr>
+<td>/model</td>
+<td>设置当前使用的模型。</td>
+</tr>
+<tr>
+<td>/permissions</td>
+<td>选择豆包编辑文件和访问互联网时采用的权限策略：始终询问、按需询问或全部允许。</td>
+</tr>
+<tr>
+<td>/skills</td>
+<td>查看和选择云端或本地 Skills。</td>
+</tr>
+<tr>
+<td>/status</td>
+<td>查看账号和会话状态。</td>
+</tr>
+<tr>
+<td>/help</td>
+<td>查看所有的命令和快捷键说明。</td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="sec-4" class="sub-title sub-sub">非交互模式命令</h3>
-<p>登录与账号状态
-| 命令 | 说明 |
-| --- | --- |
-| doubao login | 登录豆包账号，按提示扫码授权。 |
-| doubao auth login | 登录命令的另一种写法。 |
-| doubao logout | 退出当前账号。 |
-| doubao auth logout | 退出当前账号的另一种写法。 |
-| doubao auth status | 查看登录状态。 |
-| doubao auth status --verify | 在线验证当前登录会话是否可用。 |
-查看与继续历史会话
-| 命令 | 说明 |
-| --- | --- |
-| doubao --list | 列出历史会话的 ID 和标题。
-注：不能与 -p 或 --resume 同时使用。 |
-| doubao --resume &lt;session-id&gt; -p "&lt;prompt&gt;" | 继续指定历史会话，并执行新的任务。
-注：你需要先取得会话 ID，再替换 &lt;session-id&gt;。 |
-示例：先查看历史会话，再选择需要继续的会话并执行新任务。</p>
+<p>登录与账号状态</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>doubao login</td>
+<td>登录豆包账号，按提示扫码授权。</td>
+</tr>
+<tr>
+<td>doubao auth login</td>
+<td>登录命令的另一种写法。</td>
+</tr>
+<tr>
+<td>doubao logout</td>
+<td>退出当前账号。</td>
+</tr>
+<tr>
+<td>doubao auth logout</td>
+<td>退出当前账号的另一种写法。</td>
+</tr>
+<tr>
+<td>doubao auth status</td>
+<td>查看登录状态。</td>
+</tr>
+<tr>
+<td>doubao auth status --verify</td>
+<td>在线验证当前登录会话是否可用。</td>
+</tr>
+</tbody>
+</table></div>
+<p>查看与继续历史会话</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>doubao --list</td>
+<td>列出历史会话的 ID 和标题。<br>注：不能与 -p 或 --resume 同时使用。</td>
+</tr>
+<tr>
+<td>doubao --resume &lt;session-id&gt; -p "&lt;prompt&gt;"</td>
+<td>继续指定历史会话，并执行新的任务。<br>注：你需要先取得会话 ID，再替换 &lt;session-id&gt;。</td>
+</tr>
+</tbody>
+</table></div>
+<p>示例：先查看历史会话，再选择需要继续的会话并执行新任务。</p>
 <div class="copy-card"><pre class="code-block"><code class="language-bash">doubao --list
 doubao --resume &quot;&lt;session-id&gt;&quot; -p &quot;继续上次分析，给出结论&quot;
 </code><button type="button" class="copy-btn">复制</button></pre></div>
-<p>设置启动参数
-| 命令 | 说明 |
-| --- | --- |
-| doubao -C &lt;directory&gt; | 指定工作目录。
-注：目录必须存在；相对路径以启动 CLI 时终端所在目录为基准。 |
-| doubao --model &lt;model&gt; | 指定模型，可选值以当前豆包版本支持的模型为准，默认值是 Auto。 |
-| doubao --effort &lt;effort&gt; | 设置推理强度，可选值有 Low、Medium、High（默认值）。 |
-| doubao --permission-mode &lt;mode&gt; | 设置操作权限策略。可选值有：</p>
-<ul>
-<li>ask_always：始终请求授权。</li>
-<li>ask_risky（默认值）：风险操作时请求授权。</li>
-<li>always_allow：允许所有操作。 |
-| doubao --dangerously-bypass-approvals-and-sandbox | 请求不受限的网络和文件访问。
-注：不能与 --permission-mode 同时使用。 |
-注：always_allow 和 --dangerously-bypass-approvals-and-sandbox 会扩大执行权限；请先确认任务范围与运行环境，再选择使用。
-示例：指定工作目录执行任务，需要将路径替换为本机已存在的目录。</li>
-</ul>
+<p>设置启动参数</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>doubao -C &lt;directory&gt;</td>
+<td>指定工作目录。<br>注：目录必须存在；相对路径以启动 CLI 时终端所在目录为基准。</td>
+</tr>
+<tr>
+<td>doubao --model &lt;model&gt;</td>
+<td>指定模型，可选值以当前豆包版本支持的模型为准，默认值是 Auto。</td>
+</tr>
+<tr>
+<td>doubao --effort &lt;effort&gt;</td>
+<td>设置推理强度，可选值有 Low、Medium、High（默认值）。</td>
+</tr>
+<tr>
+<td>doubao --permission-mode &lt;mode&gt;</td>
+<td>设置操作权限策略。可选值有：<br>- ask_always：始终请求授权。<br>- ask_risky（默认值）：风险操作时请求授权。<br>- always_allow：允许所有操作。</td>
+</tr>
+<tr>
+<td>doubao --dangerously-bypass-approvals-and-sandbox</td>
+<td>请求不受限的网络和文件访问。<br>注：不能与 --permission-mode 同时使用。</td>
+</tr>
+</tbody>
+</table></div>
+<p>注：always_allow 和 --dangerously-bypass-approvals-and-sandbox 会扩大执行权限；请先确认任务范围与运行环境，再选择使用。
+示例：指定工作目录执行任务，需要将路径替换为本机已存在的目录。</p>
 <div class="copy-card"><pre class="code-block"><code class="language-bash">doubao -C &quot;&lt;directory&gt;&quot; -p &quot;梳理当前项目的目录结构&quot;
 </code><button type="button" class="copy-btn">复制</button></pre></div>
 <p>示例：在指定目录中继续历史会话，并指定模型；需要将路径替换为本机已存在的目录。</p>
@@ -135,26 +224,59 @@ doubao --resume &quot;&lt;session-id&gt;&quot; -p &quot;继续上次分析，给
 <p>示例：明确允许全部操作的任务。</p>
 <div class="copy-card"><pre class="code-block"><code class="language-bash">doubao -C &quot;directory&quot; --permission-mode always_allow -p &quot;执行约定的自动化任务&quot;
 </code><button type="button" class="copy-btn">复制</button></pre></div>
-<p>执行任务
-| 命令 | 说明 |
-| --- | --- |
-| doubao -p "&lt;prompt&gt;" | 使用指定提示词，执行任务。
-注：提示词必须用英文半角引号包裹。 |
-| doubao -p "&lt;prompt&gt;" &gt; result.txt | 将标准输出保存到当前终端目录下的 result.txt 文件中。如果文件不存在，则创建；如果已存在，则覆盖原有内容。 |
-示例：分别保存标准输出和标准错误。</p>
+<p>执行任务</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>doubao -p "&lt;prompt&gt;"</td>
+<td>使用指定提示词，执行任务。<br>注：提示词必须用英文半角引号包裹。</td>
+</tr>
+<tr>
+<td>doubao -p "&lt;prompt&gt;" &gt; result.txt</td>
+<td>将标准输出保存到当前终端目录下的 result.txt 文件中。如果文件不存在，则创建；如果已存在，则覆盖原有内容。</td>
+</tr>
+</tbody>
+</table></div>
+<p>示例：分别保存标准输出和标准错误。</p>
 <div class="copy-card"><pre class="code-block"><code class="language-bash">doubao -p &quot;总结当前目录的项目结构&quot; &gt; result.txt 2&gt; error.log
 </code><button type="button" class="copy-btn">复制</button></pre></div>
 <p>启动服务
 启动服务，供其他设备通过同一豆包账号查看并派发任务。该命令会占用当前终端；运行后按界面提示操作。具体信息请参考<a href="row-041.html">在终端中使用豆包 CLI</a>。</p>
 <div class="copy-card"><pre class="code-block"><code class="language-bash">doubao --service-start
 </code><button type="button" class="copy-btn">复制</button></pre></div>
-<p>查看帮助与版本
-| 命令 | 说明 |
-| --- | --- |
-| doubao --help | 查看终端命令与参数帮助。 |
-| doubao -h | 查看终端命令与参数帮助的另一种写法。 |
-| doubao --version | 查看已安装的豆包 CLI 版本。 |
-| doubao -v | 查看已安装的豆包 CLI 版本的另一种写法。 |</p>
+<p>查看帮助与版本</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>doubao --help</td>
+<td>查看终端命令与参数帮助。</td>
+</tr>
+<tr>
+<td>doubao -h</td>
+<td>查看终端命令与参数帮助的另一种写法。</td>
+</tr>
+<tr>
+<td>doubao --version</td>
+<td>查看已安装的豆包 CLI 版本。</td>
+</tr>
+<tr>
+<td>doubao -v</td>
+<td>查看已安装的豆包 CLI 版本的另一种写法。</td>
+</tr>
+</tbody>
+</table></div>
             </section>
           </div>
           <nav class="db-pager" aria-label="上一课与下一课"><a class="db-pager-card prev" href="row-041.html"><span>← 上一课 · 第 81 / 115 课</span><strong>在终端中使用豆包 CLI</strong></a><a class="db-pager-card next" href="row-043.html"><span>下一课 · 第 83 / 115 课 →</span><strong>豆包 CLI 功能更新日志</strong></a></nav>
@@ -170,6 +292,7 @@ doubao --resume &quot;&lt;session-id&gt;&quot; -p &quot;继续上次分析，给
       <a href="../../workbuddy.html">WorkBuddy 专区</a>
       <a href="../../doubao/index.html">豆包工作专区</a>
       <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../compare.html">三平台对比</a>
       <a href="../../solutions.html">解决方案库</a>
       <a href="../../quiz.html">FDE 练习</a>
       <a href="#top">返回顶部 ↑</a>

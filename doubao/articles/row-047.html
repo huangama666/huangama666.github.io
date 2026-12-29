@@ -61,7 +61,7 @@
               <strong>第一层 · 入门启航层 · 阶段 01</strong> — 1.4 常见排障与趋势前瞻（Excel 第 47 行）
             </div>
             <div class="db-context-links">
-              <a class="dl-btn" href="https://www.doubao.com/work/docs/zh-cn/articles/157053571150-antivirus-allowlist" target="_blank" rel="noopener noreferrer">官方原文链接 ↗</a>
+              
               <a class="dl-btn" href="../analysis.html#mod-04">返回学习图谱</a>
             </div>
           </div>
@@ -93,18 +93,43 @@
 注：如果相关文件已被隔离或删除，请先确认文件位于官方安装目录，再恢复文件并将其设为信任项。
 保存设置并重新启动豆包或豆包工作，检查问题是否解决。
 企业版安全软件
-企业版安全软件通常由 IT 管理员统一管理，无需由普通用户逐台操作。请联系企业 IT 管理员，并由管理员按以下优先级选择添加白名单的合适方式：
-| 优先级 | 方式 | 说明 |
-| --- | --- | --- |
-| 1 | 数字签名或发布者 | 如果安全软件支持，建议优先使用此方式，避免客户端升级后反复维护规则。 |
-| 2 | 应用名或可执行文件名 | 根据本文第三部分“配置信息参考”中“应用名称”下的 Windows 可执行文件名或 macOS 应用名称进行配置。 |
-| 3 | 安装目录或被拦截文件 | 如果安全软件仅支持路径规则，可添加客户端的实际安装目录，或明确被拦截的文件。 |
-| 4 | 数据目录 | 仅当安全软件明确拦截数据目录的读写时使用，并将范围限制在对应产品目录范围内。 |</p>
+企业版安全软件通常由 IT 管理员统一管理，无需由普通用户逐台操作。请联系企业 IT 管理员，并由管理员按以下优先级选择添加白名单的合适方式：</p>
 </li>
-<li>
-<p>验证配置结果
-完成配置后，重新启动豆包工作，并检查白屏、无法启动、更新异常或加载缓慢等问题是否消失。如果问题仍然存在，请保留前面记录的客户端、系统和安全软件版本信息，并联系企业 IT 管理员或相关技术支持继续排查。</p>
-</li>
+</ol>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>优先级</th>
+<th>方式</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>数字签名或发布者</td>
+<td>如果安全软件支持，建议优先使用此方式，避免客户端升级后反复维护规则。</td>
+</tr>
+<tr>
+<td>2</td>
+<td>应用名或可执行文件名</td>
+<td>根据本文第三部分“配置信息参考”中“应用名称”下的 Windows 可执行文件名或 macOS 应用名称进行配置。</td>
+</tr>
+<tr>
+<td>3</td>
+<td>安装目录或被拦截文件</td>
+<td>如果安全软件仅支持路径规则，可添加客户端的实际安装目录，或明确被拦截的文件。</td>
+</tr>
+<tr>
+<td>4</td>
+<td>数据目录</td>
+<td>仅当安全软件明确拦截数据目录的读写时使用，并将范围限制在对应产品目录范围内。</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="3">
+<li>验证配置结果
+完成配置后，重新启动豆包工作，并检查白屏、无法启动、更新异常或加载缓慢等问题是否消失。如果问题仍然存在，请保留前面记录的客户端、系统和安全软件版本信息，并联系企业 IT 管理员或相关技术支持继续排查。</li>
 </ol>
 <h3 id="sec-4" class="sub-title sub-sub">问题 2：应用安装目录的权限不足</h3>
 <p>说明：下面以 Windows 系统为例进行说明。
@@ -114,7 +139,7 @@
 <li>在系统的资源管理器中打开豆包工作的安装目录。</li>
 <li>定位到豆包工作安装目录中 DoubaoWork 文件夹的上一级文件夹。例如安装目录为 D:\software\DoubaoWork\DoubaoWork.exe，则定位到 software 文件夹。</li>
 <li>右键该文件夹，点击 属性 &gt; 安全 &gt; 高级。如果弹窗中出现下图中的 未知账户 主体，且该主体只有读取和执行权限，则大概率说明安装目录的权限存在问题。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/6ef00341e9fc4465a210e941f70af8c0~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy">
+<img alt="" src="../media/article-images/d6e9d5b2a9fb.jpg" loading="lazy">
 解决办法
 你可以将豆包工作重新安装到其他目录，或者在现有安装目录中增加参数后重新启动豆包工作。</li>
 </ol>
@@ -141,19 +166,19 @@
 <li>在本文页面底部找到 相关资源下载，下载并解压 AHA 电脑医生。</li>
 <li>
 <p>打开 AHA 电脑医生，在左上角确认当前的检测对象是 豆包工作。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/5d016f4c50cf4a95ba9e41438ab2bf9e~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></p>
+<img alt="" src="../media/article-images/9fd74286f34b.jpg" loading="lazy"></p>
 </li>
 <li>
 <p>在界面左侧导航栏点击 模块屏蔽。</p>
 </li>
 <li>点击 全部屏蔽并重启 一键屏蔽所有模块，或者勾选指定模块后点击 屏蔽并重启 屏蔽指定模块。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/079d9c2bec244ebb9b27bf3c32f589c8~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy">
+<img alt="" src="../media/article-images/492e5c6f623e.jpg" loading="lazy">
 注：</li>
 </ol>
 <ul>
 <li>如需取消屏蔽，你可以进入 AHA 电脑医生的 模块屏蔽 页面，在“已屏蔽模块”列表下方点击 取消屏蔽。</li>
 <li>如需补充屏蔽其他模块，取消屏蔽后点击 刷新 即可恢复查看所有可屏蔽模块，按需屏蔽即可。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/62d9b846c9ea42ada1f167f995942146~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></li>
+<img alt="" src="../media/article-images/ddfbd8e21349.jpg" loading="lazy"></li>
 </ul>
 <h2 id="sec-6" class="sec-title">三、添加白名单的配置信息参考</h2>
 <p>无论使用个人版还是企业版安全软件，都可以参考以下应用名称、可执行文件名和常见目录配置白名单。客户端的实际安装位置可能因安装方式而异，请优先以设备中显示的路径为准。</p>
@@ -231,6 +256,7 @@
       <a href="../../workbuddy.html">WorkBuddy 专区</a>
       <a href="../../doubao/index.html">豆包工作专区</a>
       <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../compare.html">三平台对比</a>
       <a href="../../solutions.html">解决方案库</a>
       <a href="../../quiz.html">FDE 练习</a>
       <a href="#top">返回顶部 ↑</a>

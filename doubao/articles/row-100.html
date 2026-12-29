@@ -32,7 +32,7 @@
           <span>为 AI 同事接入企业内网</span>
         </div>
         <h1>为 AI 同事接入企业内网</h1>
-        <p class="detail-sub">一、功能简介 *版本要求：豆包工作 V2.39.7 及以上版本。  豆包工作 AI 同事（以下简称“AI 同事”）可以通过多种方式接入企业内网，企业 IT 人员和 AI 同事管理员可以基于使用场景选择合适的接入方式。 **接入方式 *适合场景 *任务执行环境 *前提条件 *网络代理  *需要在 AI</p>
+        <p class="detail-sub">*版本要求：豆包工作 V2.39.7 及以上版本。 豆包工作 AI 同事（以下简称“AI 同事”）可以通过多种方式接入企业内网，企业 IT 人员和 AI 同事管理员可以基于使用场景选择合适的接入方式。 **接入方式 *适合场景 *任务执行环境 *前提条件 *网络代理 *需要在 AI</p>
         <div class="detail-meta">
           <span class="pill pill-practice">官方文档</span>
           <span class="pill pill-article">图文教程 · 约 2,294 字 · 8 张配图</span>
@@ -64,7 +64,7 @@
               <strong>第三层 · 组织协同与实战应用层 · 阶段 05</strong> — 5.5 企业内网、身份认证与权限治理（Excel 第 100 行）
             </div>
             <div class="db-context-links">
-              <a class="dl-btn" href="https://www.doubao.com/work/docs/zh-cn/articles/504546791179-ai-coworker-intranet-access" target="_blank" rel="noopener noreferrer">官方原文链接 ↗</a>
+              
               <a class="dl-btn" href="../analysis.html#mod-16">返回学习图谱</a>
             </div>
           </div>
@@ -72,49 +72,74 @@
             <section>
               <h2 id="sec-1" class="sec-title">一、功能简介</h2>
 <p>版本要求：豆包工作 V2.39.7 及以上版本。
-豆包工作 AI 同事（以下简称“AI 同事”）可以通过多种方式接入企业内网，企业 IT 人员和 AI 同事管理员可以基于使用场景选择合适的接入方式。
-| 接入方式 | 适合场景 | 任务执行环境 | 前提条件 |
-| --- | --- | --- | --- |
-| 网络代理 | 需要在 AI 同事中使用 MCP 插件且插件需要调用内网接口，例如内网 CRM、工单系统、内网 MCP 服务等。有关插件的具体信息请参考<a href="row-097.html">管理 AI 同事的插件和技能</a>。 | 云端，调用请求经过代理进入内网 | 部署 <a href="https://www.feishu.cn/hc/zh-CN/articles/424209443897" target="_blank" rel="noopener noreferrer">AnyCross</a> 代理集群，并配置需要访问的域名或 IP 网段。 |
-| 内网设备 | AI 同事在指定设备上执行命令或读写文件，需要使用该设备上登录的账号、安装的工具，并通过该设备连接内网。例如，查询内网数据、处理内部文件、排查系统问题等。 | 指定设备 | 在指定设备上安装并运行 AI 同事和本地智能体的连接器 ai-coworker CLI。 |
-| 本地智能体 | 将任务交给本地设备上安装的编程智能体（Trae、Claude Code、Codex）。例如，在已有项目中修改代码、运行测试，或使用本地工具完成其他命令行任务。 | 运行相关编程工具的设备 | 在本地设备上安装并登录本地的编程智能体，安装并运行 AI 同事和本地智能体的连接器 ai-coworker CLI。 |
-本文介绍如何通过网络代理方式接入内网。有关通过内网设备或本地智能体接入内网的具体信息，请参考<a href="row-098.html">管理 AI 同事的设备</a>、<a href="row-099.html">管理 AI 同事的协作智能体</a>。</p>
+豆包工作 AI 同事（以下简称“AI 同事”）可以通过多种方式接入企业内网，企业 IT 人员和 AI 同事管理员可以基于使用场景选择合适的接入方式。</p>
+<div class="table-wrap"><table class="md-table">
+<thead>
+<tr>
+<th>接入方式</th>
+<th>适合场景</th>
+<th>任务执行环境</th>
+<th>前提条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>网络代理</td>
+<td>需要在 AI 同事中使用 MCP 插件且插件需要调用内网接口，例如内网 CRM、工单系统、内网 MCP 服务等。有关插件的具体信息请参考<a href="row-097.html">管理 AI 同事的插件和技能</a>。</td>
+<td>云端，调用请求经过代理进入内网</td>
+<td>部署 <strong>AnyCross</strong> 代理集群，并配置需要访问的域名或 IP 网段。</td>
+</tr>
+<tr>
+<td>内网设备</td>
+<td>AI 同事在指定设备上执行命令或读写文件，需要使用该设备上登录的账号、安装的工具，并通过该设备连接内网。例如，查询内网数据、处理内部文件、排查系统问题等。</td>
+<td>指定设备</td>
+<td>在指定设备上安装并运行 AI 同事和本地智能体的连接器 ai-coworker CLI。</td>
+</tr>
+<tr>
+<td>本地智能体</td>
+<td>将任务交给本地设备上安装的编程智能体（Trae、Claude Code、Codex）。例如，在已有项目中修改代码、运行测试，或使用本地工具完成其他命令行任务。</td>
+<td>运行相关编程工具的设备</td>
+<td>在本地设备上安装并登录本地的编程智能体，安装并运行 AI 同事和本地智能体的连接器 ai-coworker CLI。</td>
+</tr>
+</tbody>
+</table></div>
+<p>本文介绍如何通过网络代理方式接入内网。有关通过内网设备或本地智能体接入内网的具体信息，请参考<a href="row-098.html">管理 AI 同事的设备</a>、<a href="row-099.html">管理 AI 同事的协作智能体</a>。</p>
 <h2 id="sec-2" class="sec-title">二、操作流程</h2>
 <p>AI 同事通过网络代理接入企业内网时，需要企业 IT 人员先在内网部署代理并将其添加到 AnyCross 代理集群，然后由 AI 同事的管理员为 AI 同事配置网络代理。配置成功后，在 AI 同事中调用 MCP 插件时，调用请求经由网络代理进入企业内网。</p>
 <h3 id="sec-3" class="sub-title sub-sub">1. 企业 IT 人员部署代理集群</h3>
 <ol>
-<li>在既能访问相关内网服务，又能出站访问所需公网服务的服务器上部署代理。该代理会在后续步骤中被添加到 AnyCross 代理集群。有关部署代理的具体信息，请参考<a href="https://anycross.feishu.cn/documentation/platform/deploy-on-prem-service-linux" target="_blank" rel="noopener noreferrer">部署本地代理服务（Linux）</a>或<a href="https://anycross.feishu.cn/documentation/platform/deploy-on-prem-service-windows" target="_blank" rel="noopener noreferrer">部署本地代理服务（Windows）</a>。</li>
-<li>登录 <a href="https://anycross.feishu.cn/console" target="_blank" rel="noopener noreferrer">AnyCross 控制台</a>，在 本地代理服务 中添加代理集群，在集群的 使用渠道 中勾选 豆包工作 AI 同事。你也可以更新已有代理集群的使用渠道配置。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/f7d48f8cc3c4448c9b53d9bf0eddf4b5~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></li>
+<li>在既能访问相关内网服务，又能出站访问所需公网服务的服务器上部署代理。该代理会在后续步骤中被添加到 AnyCross 代理集群。有关部署代理的具体信息，请参考<strong>部署本地代理服务（Linux）</strong>或<strong>部署本地代理服务（Windows）</strong>。</li>
+<li>登录 <strong>AnyCross 控制台</strong>，在 本地代理服务 中添加代理集群，在集群的 使用渠道 中勾选 豆包工作 AI 同事。你也可以更新已有代理集群的使用渠道配置。
+<img alt="" src="../media/article-images/98af26009ce5.jpg" loading="lazy"></li>
 </ol>
-<figure class="kf-figure"><img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/3fd6b4d819e94d569aa4f3a8555aa424~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy" class="shot"></figure>
+<figure class="kf-figure"><img alt="" src="../media/article-images/7fca566fde9f.jpg" loading="lazy" class="shot"></figure>
 <ol start="3">
 <li>
 <p>在 Anycross 集群中添加事先部署的代理。集群中需要至少有一台代理在线，生产环境中建议至少添加两台代理实现容灾与备份。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/c5ce6f9517ce4477b09bbcebbae418db~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></p>
+<img alt="" src="../media/article-images/70ec80af45ec.jpg" loading="lazy"></p>
 </li>
 <li>
 <p>点击该代理集群，在右上角点击 分享，在弹窗中点击 添加协作者，将 AI 同事的管理员添加为集群的协作者并至少授予“可使用”权限，以便管理员能够完成后续的相关配置。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/02ea3e8c044945d8be2549757145a677~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></p>
+<img alt="" src="../media/article-images/6e5ffb38073f.jpg" loading="lazy"></p>
 </li>
 </ol>
-<figure class="kf-figure"><img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/cf530dc3eace4bba96fe0501287cd67b~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy" class="shot"></figure>
+<figure class="kf-figure"><img alt="" src="../media/article-images/9c8a26a296b2.jpg" loading="lazy" class="shot"></figure>
 <h3 id="sec-4" class="sub-title sub-sub">2. AI 同事管理员配置网络代理并安装插件</h3>
-<p>操作前说明：企业需要先在<a href="https://feishu.cn/admin/" target="_blank" rel="noopener noreferrer">企业管理后台</a>创建 MCP 插件，仅内网可访问的 MCP 插件需要在创建插件时将网络要求设置为 仅内网可用。具体信息请参考<a href="https://open.doubao.com/document/plugin-docs-center/getting-started/what-is-plugin" target="_blank" rel="noopener noreferrer">什么是插件</a>。</p>
+<p>操作前说明：企业需要先在<strong>企业管理后台</strong>创建 MCP 插件，仅内网可访问的 MCP 插件需要在创建插件时将网络要求设置为 仅内网可用。具体信息请参考<strong>什么是插件</strong>。</p>
 <ol>
 <li>
 <p>打开豆包工作客户端，在左侧导航栏点击 AI 同事 查看自己有管理权限的所有 AI 同事。点击目标 AI 同事进入其管理页面。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/54e819cc73a541f4b6ad1bae213d793f~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></p>
+<img alt="" src="../media/article-images/492ca70b0fce.jpg" loading="lazy"></p>
 </li>
 <li>
 <p>在 能力 &gt; 企业集成 标签页下点击 访问企业内网 右侧的 配置。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/c7e1e492a3c9492d8b0e91ad762a434c~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy"></p>
+<img alt="" src="../media/article-images/f514e7b77004.jpg" loading="lazy"></p>
 </li>
 <li>
 <p>参考下述说明填写网络代理配置，点击 保存。
 代理集群：选择你有权使用的在线集群，离线集群不可选。每个 AI 同事只能绑定一个代理集群。
 内网域名 和 IP 网段：至少填写一项，在右侧点击 图标可添加多个域名或网段。域名支持精确匹配或通配符，例如 crm.example.com、<em>.example.com。IP 网段使用 IPv4 CIDR，例如 192.168.0.0/24。
-<img alt="" src="https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/85de764cb7ca4d6e8a5cd8ec25cd4f07~tplv-jbbdkfciu3-image:0:0.image" referrerpolicy="no-referrer" loading="lazy">
+<img alt="" src="../media/article-images/d31bcc541bfa.jpg" loading="lazy">
 管理员配置网络代理时，请注意：
 AI 同事如果只需连接企业内网，则配置网络代理即可。如需通过企业身份认证换取访问凭证时，还需配置企业身份认证，具体信息请参考<a href="row-101.html">为 AI 同事接入企业身份认证</a>。
 填写域名和网段时，确保覆盖了 MCP 插件需要访问的所有地址，同时避免放行无关地址。例如，MCP 服务只需访问 https://mcp.crm.example.com/mcp，则填写 mcp.crm.example.com 域名，无需使用通配符放行</em>.crm.example.com 下的所有子域名。
@@ -139,17 +164,26 @@ AI 同事如果只需连接企业内网，则配置网络代理即可。如需�
 </tr>
 <tr>
 <td>安装插件时提示“暂无可用的网络代理”</td>
-<td>- 如果是因为当前的 AI 同事未配置网络代理，请参考本文“AI 同事管理员配置网络代理并安装插件”配置网络代理。</td>
+<td>- 如果是因为当前的 AI 同事未配置网络代理，请参考本文“AI 同事管理员配置网络代理并安装插件”配置网络代理。<br>- 如果是因为代理集群离线或不可访问，需由企业 IT 人员进行排查。</td>
+</tr>
+<tr>
+<td>插件需访问的目标地址未命中网络代理中设置的访问规则</td>
+<td>访问规则需覆盖插件实际访问的完整域名或 IP，需在网络代理设置中填写完整的域名或 IP 网段。</td>
+</tr>
+<tr>
+<td>已经配置网络代理但调用还是超时</td>
+<td>检查代理服务器能否访问目标服务、解析目标域名，再检查配置网络代理时填写的域名或 IP 是否覆盖实际需要访问的地址。需要访问内网的请求只能经由代理进入内网。</td>
+</tr>
+<tr>
+<td>官方插件访问不了内网</td>
+<td>官方插件在创建时应设置为公网可用。插件需要访问内网服务时由企业创建自建插件，网络要求选“仅内网可用”。</td>
+</tr>
+<tr>
+<td>进行企业身份认证时网络连接不通</td>
+<td>如果企业身份认证服务部署在内网，则配置网络代理时需添加该服务的域名。</td>
 </tr>
 </tbody>
 </table></div>
-<ul>
-<li>如果是因为代理集群离线或不可访问，需由企业 IT 人员进行排查。 |
-| 插件需访问的目标地址未命中网络代理中设置的访问规则 | 访问规则需覆盖插件实际访问的完整域名或 IP，需在网络代理设置中填写完整的域名或 IP 网段。 |
-| 已经配置网络代理但调用还是超时 | 检查代理服务器能否访问目标服务、解析目标域名，再检查配置网络代理时填写的域名或 IP 是否覆盖实际需要访问的地址。需要访问内网的请求只能经由代理进入内网。 |
-| 官方插件访问不了内网 | 官方插件在创建时应设置为公网可用。插件需要访问内网服务时由企业创建自建插件，网络要求选“仅内网可用”。 |
-| 进行企业身份认证时网络连接不通 | 如果企业身份认证服务部署在内网，则配置网络代理时需添加该服务的域名。 |</li>
-</ul>
             </section>
           </div>
           <nav class="db-pager" aria-label="上一课与下一课"><a class="db-pager-card prev" href="row-099.html"><span>← 上一课 · 第 56 / 115 课</span><strong>管理 AI 同事的协作智能体</strong></a><a class="db-pager-card next" href="row-101.html"><span>下一课 · 第 58 / 115 课 →</span><strong>为 AI 同事接入企业身份认证（校验 JWT）</strong></a></nav>
@@ -165,6 +199,7 @@ AI 同事如果只需连接企业内网，则配置网络代理即可。如需�
       <a href="../../workbuddy.html">WorkBuddy 专区</a>
       <a href="../../doubao/index.html">豆包工作专区</a>
       <a href="../../qwenwork/index.html">千问办公专区</a>
+      <a href="../../compare.html">三平台对比</a>
       <a href="../../solutions.html">解决方案库</a>
       <a href="../../quiz.html">FDE 练习</a>
       <a href="#top">返回顶部 ↑</a>
