@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FDE 备考练习 · FDE 学院</title>
   <meta name="description" content="按腾讯云人工智能前沿部署工程师（FDE）课程的 12 章、76 节练习。152 道原创单选题，选完即看答案和解析，可重练错题。">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/official-hub.css">
   <style>.fq {
+  --header: 68px; --anchor: 88px;
   --good: #19623e; --bad: #a43d26;
   --good-bg:#eff8f1; --bad-bg:#fff4ee;
   padding-block: clamp(25px,3vw,46px) 76px;
@@ -24,7 +25,7 @@
 .fq svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
 .fq-head,.fq-row,.fq-notes { display: flex; align-items: center; justify-content: space-between; gap: 14px }
 .fq-head { margin-bottom: 26px; align-items: end }
-.fq .section-kicker { width: fit-content; letter-spacing: .035em; font-size: 13px; line-height: 1.4; font-family: inherit; font-weight: 500 }
+.fq .section-kicker { display: inline-flex; width: fit-content; color: var(--muted); letter-spacing: .02em; font-size: 13px; line-height: 1.4; font-family: inherit; font-weight: 600 }
 .fq .section-kicker:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px }
 .fq h1 { margin-top: 10px; font-size: clamp(34px,3.3vw,46px); line-height: 1.25; letter-spacing: -.045em; font-weight: 800 }
 .fq h1 span { background: linear-gradient(transparent 69%,var(--yellow) 69% 92%, transparent 92%) }
@@ -176,22 +177,22 @@
 }
 </style>
 </head>
-<body id="top">
-  <header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">FDE</span><span>FDE 学院</span></a>
-    <nav class="nav" aria-label="站点导航">
+<body class="hub-page" id="top">
+  <header class="off-nav">
+  <div class="hub-wrap off-nav-inner">
+    <a class="off-brand" href="index.html"><span class="off-mark">FDE</span><span>FDE 学院</span></a>
+    <nav class="off-links" aria-label="主导航">
       <a href="index.html" class="">首页</a>
       <a href="workbuddy.html" class="">WorkBuddy</a>
       <a href="doubao/index.html" class="">豆包工作</a>
       <a href="qwenwork/index.html" class="">千问办公</a>
-      <a href="solutions.html" class="">解决方案库</a>
-      <a href="quiz.html" class="active">FDE 练习</a>
+      <a href="solutions.html?platform=all" class="">解决方案库</a>
+      <a href="compare.html" class="">选型对照</a>
     </nav>
-    <a class="header-cta" href="analysis.html">学习图谱</a>
+    <a class="off-cta" href="solutions.html?platform=all">解决方案库 →</a>
   </div>
 </header>
-  <main class="container fq">
+  <main class="hub-wrap fq">
     <div class="fq-head">
       <div>
         <a class="section-kicker" href="courses/2128099713723207680.html">人工智能前沿部署工程师 · 课程原文 ↗</a>
@@ -248,17 +249,37 @@
       <div class="fq-legend">✓ 答对　 × 答错　 ○ 未答</div>
     </dialog>
   </main>
-  <footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="source-label">FDE 学院 · 企业 AI 落地学习平台</div>
-    <div class="footer-links">
-      <a href="index.html">FDE 学院首页</a>
-      <a href="workbuddy.html">WorkBuddy 专区</a>
-      <a href="doubao/index.html">豆包工作专区</a>
-      <a href="qwenwork/index.html">千问办公专区</a>
-      <a href="compare.html">三平台对比</a>
-      <a href="solutions.html">解决方案库</a>
-      <a href="quiz.html">FDE 练习</a>
+  <footer class="off-footer">
+  <div class="hub-wrap">
+    <div class="off-foot-grid">
+      <div>
+        <div class="off-foot-brand"><span class="bm">FDE</span><span>FDE 学院</span></div>
+        <p class="off-foot-desc">企业级 AI 工作台与前沿部署工程师（FDE）中文学习平台。汇集 WorkBuddy、豆包工作与千问办公全量实战体系。</p>
+      </div>
+      <div class="off-foot-col">
+        <h4>三大工作台专区</h4>
+        <a href="workbuddy.html">WorkBuddy 专区</a>
+        <a href="doubao/index.html">豆包工作专区</a>
+        <a href="qwenwork/index.html">千问办公专区</a>
+      </div>
+      <div class="off-foot-col">
+        <h4>学习图谱与工具</h4>
+        <a href="compare.html">三平台选型对照</a>
+        <a href="analysis.html">WorkBuddy 学习图谱</a>
+        <a href="doubao/analysis.html">豆包工作学习图谱</a>
+        <a href="qwenwork/analysis.html">千问办公学习图谱</a>
+        <a href="quiz.html">FDE 备考练习（152 题）</a>
+      </div>
+      <div class="off-foot-col">
+        <h4>跨平台方案库</h4>
+        <a href="solutions.html?platform=all">全部 836 套方案</a>
+        <a href="solutions.html?platform=all&dim=industry&cat=电商 / 零售">电商与零售方案</a>
+        <a href="solutions.html?platform=all&dim=industry&cat=制造 / 供应链">制造与供应链方案</a>
+        <a href="solutions.html?platform=all&dim=industry&cat=法律 / 合规">法律与合规方案</a>
+      </div>
+    </div>
+    <div class="off-foot-bottom">
+      <span>© 2026 FDE 学院 · 企业 AI 落地学习平台</span>
       <a href="#top">返回顶部 ↑</a>
     </div>
   </div>

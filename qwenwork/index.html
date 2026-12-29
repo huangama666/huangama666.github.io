@@ -45,7 +45,7 @@
           <span style="width:18px"></span>
         </div>
         <div class="hub-stage-shot">
-          <img id="qws-img" src="media/keyframes/562a61828670_k02.jpg" alt="千问办公两店经营看板演示">
+          <img id="qws-img" src="../assets/home/scene-ecom-dashboard.jpg" alt="千问办公两店经营看板演示">
         </div>
         <div class="hub-stage-cap">
           <span id="qws-cap">淘宝与天猫两店近 7 天经营看板与口径核对</span>
@@ -78,7 +78,7 @@
       </div>
       <div class="feat-3">
         <a class="feat-card" href="#cases" data-jump-ind="电商行业">
-          <div class="feat-media"><img src="media/keyframes/562a61828670_k02.jpg" alt="电商行业应用" loading="lazy"></div>
+          <div class="feat-media"><img src="../assets/home/scene-ecom-dashboard.jpg" alt="电商行业应用" loading="lazy"></div>
           <div class="feat-body">
             <div class="feat-kicker"><i class="hub-vendor-dot dot-qw"></i>ECOMMERCE · 40 场景</div>
             <h3>电商行业应用</h3>
@@ -87,7 +87,7 @@
           </div>
         </a>
         <a class="feat-card" href="#cases" data-jump-ind="制造行业">
-          <div class="feat-media"><img src="media/keyframes/ff81669b0bdc_k02.jpg" alt="制造行业应用" loading="lazy"></div>
+          <div class="feat-media"><img src="../assets/home/scene-mfg-sop.jpg" alt="制造行业应用" loading="lazy"></div>
           <div class="feat-body">
             <div class="feat-kicker"><i class="hub-vendor-dot dot-qw"></i>MANUFACTURING · 33 场景</div>
             <h3>制造行业应用</h3>
@@ -96,7 +96,7 @@
           </div>
         </a>
         <a class="feat-card" href="#cases" data-jump-ind="法律行业">
-          <div class="feat-media"><img src="media/keyframes/e0bc7bf39c92_k02.jpg" alt="法律行业应用" loading="lazy"></div>
+          <div class="feat-media"><img src="../assets/home/scene-legal-split.jpg" alt="法律行业应用" loading="lazy"></div>
           <div class="feat-body">
             <div class="feat-kicker"><i class="hub-vendor-dot dot-qw"></i>LEGAL · 18 场景</div>
             <h3>法律行业应用</h3>
@@ -216,9 +216,9 @@
 
   // Hero stage switcher
   const stages = {
-    ecom: { img: 'media/keyframes/562a61828670_k02.jpg', cap: '淘宝与天猫两店近 7 天经营看板与口径核对', href: 'cases/ind-ecommerce-01.html' },
-    mfg: { img: 'media/keyframes/ff81669b0bdc_k02.jpg', cap: '产线装配视频自动抽帧分镜转 SOP 初稿', href: 'cases/ind-manufacturing-01.html' },
-    legal: { img: 'media/keyframes/e0bc7bf39c92_k02.jpg', cap: '多户扫描件按户拆分并保留原件页码', href: 'cases/ind-legal-01.html' }
+    ecom: { img: '../assets/home/scene-ecom-dashboard.jpg', cap: '淘宝与天猫两店近 7 天经营看板与口径核对', href: 'cases/ind-ecommerce-01.html' },
+    mfg: { img: '../assets/home/scene-mfg-sop.jpg', cap: '产线装配视频自动抽帧分镜转 SOP 初稿', href: 'cases/ind-manufacturing-01.html' },
+    legal: { img: '../assets/home/scene-legal-split.jpg', cap: '多户扫描件按户拆分并保留原件页码', href: 'cases/ind-legal-01.html' }
   };
   document.querySelectorAll('.stage-mini-tab').forEach(b => b.onclick = () => {
     const s = stages[b.dataset.qws]; if (!s) return;
